@@ -64,6 +64,33 @@
         <loc>https://thai-cp.github.io/dev/beginner/general/run-code/</loc>
       </url>
       <url>
+        <loc>https://thai-cp.github.io/dev/data-structures/hash-table/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/data-structures/heap/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/data-structures/priority-queue/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/data-structures/set-map/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/dp/interval/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/dp/intro/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/dp/knapsack/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/dp/lcs/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/dp/lis/</loc>
+      </url>
+      <url>
         <loc>https://thai-cp.github.io/dev/dsa-basic/binary-search/</loc>
       </url>
       <url>
@@ -91,6 +118,9 @@
         <loc>https://thai-cp.github.io/dev/dsa-basic/queue/</loc>
       </url>
       <url>
+        <loc>https://thai-cp.github.io/dev/dsa-basic/recursion/</loc>
+      </url>
+      <url>
         <loc>https://thai-cp.github.io/dev/dsa-basic/sorting/</loc>
       </url>
       <url>
@@ -104,6 +134,15 @@
       </url>
       <url>
         <loc>https://thai-cp.github.io/dev/general/resources/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/graph/binary-search-tree/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/graph/binary-tree/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/misc/greedy/</loc>
       </url>
       <url>
         <loc>https://thai-cp.github.io/dev/problems/</loc>
