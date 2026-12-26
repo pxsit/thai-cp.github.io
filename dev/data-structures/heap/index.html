@@ -27,7 +27,7 @@
       
       
       <link rel="icon" href="../../assets/logo.png">
-      <meta name="generator" content="zensical-0.1.7">
+      <meta name="generator" content="zensical-0.1.8">
     
     
       
@@ -38,7 +38,7 @@
       
         
       
-      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.8121bb91.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.87aac699.min.css">
       
         
           
@@ -351,7 +351,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../dsa-basic/graph-terminology/" class="md-tabs__link">
+        <a href="../../graph/graph-terminology/" class="md-tabs__link">
           
   
   กราฟ
@@ -2144,7 +2144,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dsa-basic/graph-terminology/" class="md-nav__link">
+      <a href="../../graph/graph-terminology/" class="md-nav__link">
         
   
   
@@ -2171,7 +2171,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dsa-basic/graph-representation/" class="md-nav__link">
+      <a href="../../graph/graph-representation/" class="md-nav__link">
         
   
   
@@ -2198,7 +2198,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dsa-basic/graph-traversal/" class="md-nav__link">
+      <a href="../../graph/graph-traversal/" class="md-nav__link">
         
   
   
@@ -2260,6 +2260,60 @@
     
   
   Binary Search Tree
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graph/dsu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Disjoint Set Union
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graph/shortest-path/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Shortest Path
 
     
   </span>
@@ -2756,7 +2810,7 @@
 <li>ลูกซ้ายของ <span class="arithmatex">\(i\)</span> คือ <span class="arithmatex">\(2i + 1\)</span> และลูกขวาคือ <span class="arithmatex">\(2i + 2\)</span></li>
 <li>parent ของ <span class="arithmatex">\(i\)</span> คือ <span class="arithmatex">\(\left\lfloor \frac{i - 1}{2} \right\rfloor\)</span></li>
 </ul>
-<p>Heap ที่มี <span class="arithmatex">\(n\)</span> node สูงประมาณ <span class="arithmatex">\(\log_{2}n\)</span> ชั้น การเพิ่มและลบเดินขึ้นหรือลงแค่เส้นทางเดียว จึงใช้เวลา <span class="arithmatex">\(O(\log n)\)</span></p>
+<p>Heap ที่มี <span class="arithmatex">\(n\)</span> node สูงประมาณ <span class="arithmatex">\(\log_{2}n\)</span> ชั้น การเพิ่มและลบเดินขึ้นหรือลงแค่เส้นทางเดียว จึงใช้เวลา <span class="arithmatex">\(\mathcal{O}(\log n)\)</span></p>
 <h2 id="operations-min-heap">Operations (min-heap)</h2>
 <h3 id="insert-sift-up">Insert: sift up</h3>
 <p>ใส่ค่าใหม่ที่ช่องท้ายสุดของ array (รักษาความเป็น complete tree) แล้ว <strong>ลอยขึ้น</strong> (sift up): ถ้าน้อยกว่า parent ให้สลับ ทำซ้ำจนไม่น้อยกว่า parent หรือถึง root</p>
@@ -2776,25 +2830,25 @@
 <tbody>
 <tr>
 <td>ดูค่าน้อยสุด (<code>top</code>)</td>
-<td><span class="arithmatex">\(O(1)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(1)\)</span></td>
 </tr>
 <tr>
 <td>insert (<code>push</code>)</td>
-<td><span class="arithmatex">\(O(\log n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(\log n)\)</span></td>
 </tr>
 <tr>
 <td>extract min (<code>pop</code>)</td>
-<td><span class="arithmatex">\(O(\log n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(\log n)\)</span></td>
 </tr>
 </tbody>
 </table>
 <h2 id="implementation">Implementation</h2>
 <div class="language-cpp highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">vector</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">h</span><span class="p">;</span><span class="w">  </span><span class="c1">// min-heap, index เริ่มที่ 0</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kt">void</span><span class="w"> </span><span class="nf">push</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kt">void</span><span class="w"> </span><span class="nf">push</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="p">){</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="n">h</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">x</span><span class="p">);</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">h</span><span class="p">.</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">){</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">h</span><span class="p">[</span><span class="n">p</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">h</span><span class="p">[</span><span class="n">i</span><span class="p">])</span><span class="w"> </span><span class="k">break</span><span class="p">;</span>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">        </span><span class="n">swap</span><span class="p">(</span><span class="n">h</span><span class="p">[</span><span class="n">p</span><span class="p">],</span><span class="w"> </span><span class="n">h</span><span class="p">[</span><span class="n">i</span><span class="p">]);</span><span class="w">  </span><span class="c1">// sift up</span>
@@ -2802,12 +2856,12 @@
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="p">}</span>
 </span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="kt">int</span><span class="w"> </span><span class="nf">pop</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w">            </span><span class="c1">// คืนและลบค่าน้อยสุด (สมมติว่า heap ไม่ว่าง)</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="kt">int</span><span class="w"> </span><span class="nf">pop</span><span class="p">(){</span><span class="w">            </span><span class="c1">// คืนและลบค่าน้อยสุด (สมมติว่า heap ไม่ว่าง)</span>
 </span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">top</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">h</span><span class="p">[</span><span class="mi">0</span><span class="p">];</span>
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">    </span><span class="n">h</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">h</span><span class="p">.</span><span class="n">back</span><span class="p">();</span>
 </span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">    </span><span class="n">h</span><span class="p">.</span><span class="n">pop_back</span><span class="p">();</span>
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">h</span><span class="p">.</span><span class="n">size</span><span class="p">();</span>
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="nb">true</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="nb">true</span><span class="p">){</span>
 </span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">l</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">i</span><span class="p">;</span>
 </span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">l</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">h</span><span class="p">[</span><span class="n">l</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">h</span><span class="p">[</span><span class="n">c</span><span class="p">])</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">l</span><span class="p">;</span>
 </span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">r</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">h</span><span class="p">[</span><span class="n">r</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">h</span><span class="p">[</span><span class="n">c</span><span class="p">])</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">r</span><span class="p">;</span><span class="w">  </span><span class="c1">// c = ตัวที่น้อยสุดในสามตัว</span>
@@ -2819,7 +2873,7 @@
 </span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a><span class="p">}</span>
 </span></code></pre></div>
 <h2 id="heap-sort">Heap sort</h2>
-<p>Push ทุกค่าลง heap แล้ว pop ออกทีละตัว จะได้ค่าเรียงจากน้อยไปมาก ใช้เวลา <span class="arithmatex">\(O(n\log n)\)</span></p>
+<p>Push ทุกค่าลง heap แล้ว pop ออกทีละตัว จะได้ค่าเรียงจากน้อยไปมาก ใช้เวลา <span class="arithmatex">\(\mathcal{O}(n\log n)\)</span></p>
 <h2 id="stl">ใช้ใน STL</h2>
 <p>ในการแข่งขันใช้ <code>priority_queue</code> ซึ่งเป็น heap สำเร็จรูป (ค่าเริ่มต้นเป็น max-heap) รายละเอียดอยู่ในบท <a href="../priority-queue/">Priority Queue</a></p>
 <div class="language-cpp highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">priority_queue</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">maxHeap</span><span class="p">;</span>
@@ -2899,14 +2953,18 @@
       <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.tabs","navigation.expand"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"คัดลอกแล้ว","clipboard.copy":"คัดลอก","clipboard.error":"Could not copy to clipboard","search.result.more.one":"อีกหนึ่งในหน้านี้","search.result.more.other":"# เพิ่มเติมในหน้านี้","search.result.none":"ไม่พบเอกสารที่ตรงกัน","search.result.one":"พบเอกสารที่ตรงกัน","search.result.other":"พบ # เอกสารที่ตรงกัน","search.result.placeholder":"พิมพ์เพื่อเริ่มค้นหา","search.result.term.missing":"ไม่พบ","select.version":"เลือกเวอร์ชัน"},"version":null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.40ef154a.min.js"></script>
+      <script src="../../assets/javascripts/bundle.3509a7a6.min.js"></script>
       
+      
+        <script src="../../js/mermaid-labels.js"></script>
       
         <script src="../../js/problem-filter.js"></script>
       
         <script src="../../js/widgets/bst.js"></script>
       
         <script src="../../js/widgets/coin-change.js"></script>
+      
+        <script src="../../js/widgets/graph.js"></script>
       
         <script src="../../js/widgets/hash-table.js"></script>
       

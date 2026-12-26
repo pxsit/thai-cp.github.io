@@ -100,15 +100,6 @@
         <loc>https://thai-cp.github.io/dev/dsa-basic/complexity/</loc>
       </url>
       <url>
-        <loc>https://thai-cp.github.io/dev/dsa-basic/graph-representation/</loc>
-      </url>
-      <url>
-        <loc>https://thai-cp.github.io/dev/dsa-basic/graph-terminology/</loc>
-      </url>
-      <url>
-        <loc>https://thai-cp.github.io/dev/dsa-basic/graph-traversal/</loc>
-      </url>
-      <url>
         <loc>https://thai-cp.github.io/dev/dsa-basic/intro-ds/</loc>
       </url>
       <url>
@@ -143,6 +134,21 @@
       </url>
       <url>
         <loc>https://thai-cp.github.io/dev/graph/binary-tree/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/graph/dsu/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/graph/graph-representation/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/graph/graph-terminology/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/graph/graph-traversal/</loc>
+      </url>
+      <url>
+        <loc>https://thai-cp.github.io/dev/graph/shortest-path/</loc>
       </url>
       <url>
         <loc>https://thai-cp.github.io/dev/misc/greedy/</loc>

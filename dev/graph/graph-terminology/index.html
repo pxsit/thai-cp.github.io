@@ -12,33 +12,33 @@
         <meta name="author" content="Thanabadee Thara-ngoen (Mingyuanz)">
       
       
-        <link rel="canonical" href="https://thai-cp.github.io/dev/dsa-basic/graph-representation/">
+        <link rel="canonical" href="https://thai-cp.github.io/dev/graph/graph-terminology/">
       
       
       
       
-        <link rel="prev" href="../graph-terminology/">
+        <link rel="prev" href="../../data-structures/hash-table/">
       
       
-        <link rel="next" href="../graph-traversal/">
+        <link rel="next" href="../graph-representation/">
       
       
         
       
       
       <link rel="icon" href="../../assets/logo.png">
-      <meta name="generator" content="zensical-0.1.7">
+      <meta name="generator" content="zensical-0.1.8">
     
     
       
-        <title>Graph Representation - Thailand Competitive Programming Wiki</title>
+        <title>Introduction to Graph - Thailand Competitive Programming Wiki</title>
       
     
     
       
         
       
-      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.8121bb91.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.87aac699.min.css">
       
         
           
@@ -133,7 +133,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Graph Representation
+              Introduction to Graph
             
           </span>
         </div>
@@ -305,7 +305,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../complexity/" class="md-tabs__link">
+        <a href="../../dsa-basic/complexity/" class="md-tabs__link">
           
   
   โครงสร้างข้อมูลและอัลกอริทึมพื้นฐาน
@@ -351,7 +351,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../graph-terminology/" class="md-tabs__link">
+        <a href="././" class="md-tabs__link">
           
   
   กราฟ
@@ -1522,7 +1522,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../complexity/" class="md-nav__link">
+      <a href="../../dsa-basic/complexity/" class="md-nav__link">
         
   
   
@@ -1549,7 +1549,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../intro-ds/" class="md-nav__link">
+      <a href="../../dsa-basic/intro-ds/" class="md-nav__link">
         
   
   
@@ -1576,7 +1576,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../recursion/" class="md-nav__link">
+      <a href="../../dsa-basic/recursion/" class="md-nav__link">
         
   
   
@@ -1603,7 +1603,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../binary-search/" class="md-nav__link">
+      <a href="../../dsa-basic/binary-search/" class="md-nav__link">
         
   
   
@@ -1630,7 +1630,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../sorting/" class="md-nav__link">
+      <a href="../../dsa-basic/sorting/" class="md-nav__link">
         
   
   
@@ -1657,7 +1657,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../prefix-sum/" class="md-nav__link">
+      <a href="../../dsa-basic/prefix-sum/" class="md-nav__link">
         
   
   
@@ -1684,7 +1684,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../linked-list/" class="md-nav__link">
+      <a href="../../dsa-basic/linked-list/" class="md-nav__link">
         
   
   
@@ -1711,7 +1711,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../stack/" class="md-nav__link">
+      <a href="../../dsa-basic/stack/" class="md-nav__link">
         
   
   
@@ -1738,7 +1738,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../queue/" class="md-nav__link">
+      <a href="../../dsa-basic/queue/" class="md-nav__link">
         
   
   
@@ -1991,33 +1991,6 @@
                   
   
   
-  
-  
-    <li class="md-nav__item">
-      <a href="../graph-terminology/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Introduction to Graph
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-                
-              
-                
-                  
-  
-  
     
   
   
@@ -2037,7 +2010,7 @@
   <span class="md-ellipsis">
     
   
-  Graph Representation
+  Introduction to Graph
 
     
   </span>
@@ -2054,7 +2027,7 @@
   <span class="md-ellipsis">
     
   
-  Graph Representation
+  Introduction to Graph
 
     
   </span>
@@ -2078,10 +2051,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#edge-list" class="md-nav__link">
+  <a href="#graph" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Edge List
+        กราฟ (graph) คืออะไร?
       </span>
     </span>
   </a>
@@ -2089,24 +2062,195 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#adjacency-matrix" class="md-nav__link">
+  <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Adjacency Matrix
+        ประเภทของกราฟและนิยามต่างๆของกราฟ
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ประเภทของกราฟและนิยามต่างๆของกราฟ">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#directed-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟแบบมีทิศทาง (directed graph)
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#adjacency-list" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#undirected-graph" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Adjacency List
+        กราฟแบบไม่มีทิศทาง (undirected graph)
       </span>
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weighted-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟถ่วงน้ำหนัก (weighted graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#unweighted-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟไม่ถ่วงน้ำหนัก (unweighted graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#simple-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟอย่างง่าย (simple graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#multigraph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        มัลติกราฟ (multigraph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#path" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        วิถี (path)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#walk" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ทางเดิน (walk)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        วัฏจักร หรือวังวน (cycle)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#degree" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ดีกรี (degree)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connected-component" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ส่วนประกอบที่เชื่อมกัน (connected component)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connected-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟเชื่อมโยง (connected graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#directed-acyclic-graph-dag" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        directed acyclic graph (DAG)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟบริบูรณ์ (complete graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ต้นไม้ (tree)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#forest" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ป่า (forest)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2114,6 +2258,33 @@
   
 </nav>
       
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-representation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Graph Representation
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2153,7 +2324,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../graph/binary-tree/" class="md-nav__link">
+      <a href="../binary-tree/" class="md-nav__link">
         
   
   
@@ -2180,7 +2351,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../graph/binary-search-tree/" class="md-nav__link">
+      <a href="../binary-search-tree/" class="md-nav__link">
         
   
   
@@ -2188,6 +2359,60 @@
     
   
   Binary Search Tree
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dsu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Disjoint Set Union
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../shortest-path/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Shortest Path
 
     
   </span>
@@ -2541,10 +2766,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#edge-list" class="md-nav__link">
+  <a href="#graph" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Edge List
+        กราฟ (graph) คืออะไร?
       </span>
     </span>
   </a>
@@ -2552,24 +2777,195 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#adjacency-matrix" class="md-nav__link">
+  <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Adjacency Matrix
+        ประเภทของกราฟและนิยามต่างๆของกราฟ
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ประเภทของกราฟและนิยามต่างๆของกราฟ">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#directed-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟแบบมีทิศทาง (directed graph)
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#adjacency-list" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#undirected-graph" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Adjacency List
+        กราฟแบบไม่มีทิศทาง (undirected graph)
       </span>
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weighted-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟถ่วงน้ำหนัก (weighted graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#unweighted-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟไม่ถ่วงน้ำหนัก (unweighted graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#simple-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟอย่างง่าย (simple graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#multigraph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        มัลติกราฟ (multigraph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#path" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        วิถี (path)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#walk" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ทางเดิน (walk)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        วัฏจักร หรือวังวน (cycle)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#degree" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ดีกรี (degree)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connected-component" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ส่วนประกอบที่เชื่อมกัน (connected component)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connected-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟเชื่อมโยง (connected graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#directed-acyclic-graph-dag" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        directed acyclic graph (DAG)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        กราฟบริบูรณ์ (complete graph)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ต้นไม้ (tree)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#forest" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        ป่า (forest)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2587,78 +2983,109 @@
               <article class="md-content__inner md-typeset">
                 <a id="__skip" tabindex="-1"></a>
                 
-    <h1 style="margin-bottom: 0.1em; font-weight: bold;">Graph Representation</h1>
+    <h1 style="margin-bottom: 0.1em; font-weight: bold;">Introduction to Graph</h1>
     
         <p style="margin-top: 0em;">
             Author: Thanabadee Thara-ngoen (Mingyuanz)
         </p>
     
     <hr>
-    <p>กราฟสามารถ implement ได้ 3 แบบหลักๆด้วยกัน ได้แก่ Edge List, Adjacency Matrix, Adjacency List ซึ่งแต่ละแบบมีข้อดีข้อเสียแตกต่างกันไป</p>
-<h2 id="edge-list">Edge List</h2>
+    <h2 id="graph">กราฟ (graph) คืออะไร?</h2>
+<p>กราฟ (graph) คือโครงสร้างข้อมูลที่ประกอบไปด้วยเซตของจุดยอด (vertex) และเซตของเส้นเชื่อม (edge) โดยหนึ่งเส้นเชื่อมจะเชื่อมระหว่างจุดยอดสองจุด และแสดงความสัมพันธ์ระหว่างจุดยอดเหล่านั้น</p>
+<p><img src="../../../assets/graph-terminology/graph.jpg" alt="" width="300"></p>
+<p>ภาพด้านบนเป็นหนึ่งในตัวอย่างของกราฟ ที่ประกอบไปด้วย 6 จุดยอด และ 8 เส้นเชื่อม</p>
+<p>กราฟสามารถนำไปใช้แสดงหลายๆสิ่งในชีวิตจริงได้ เช่น การเชื่อมต่อระหว่างเมืองด้วยถนน ซึ่งในที่นี้ เมืองจะเป็นจุดยอดของกราฟ ที่ถูกเชื่อมด้วยถนน ซึ่งเป็นเส้นเชื่อมระหว่างจุดยอด เป็นต้น</p>
+<p><strong>เพิ่มเติม :</strong> จุดยอดและเส้นเชื่อมของกราฟ อาจบรรจุข้อมูลอื่นๆอยู่ด้วย เช่น จุดยอดอาจระบุสี น้ำหนัก และเส้นเชื่อมอาจระบุน้ำหนัก สี ความจุ เป็นต้น</p>
+<h2 id="_1">ประเภทของกราฟและนิยามต่างๆของกราฟ</h2>
+<h3 id="directed-graph">กราฟแบบมีทิศทาง (directed graph)</h3>
 <ul>
-<li>เก็บกราฟใน <code>vector&lt;pair&lt;int, int&gt;&gt; graph(m)</code> โดย <code>m</code> คือจำนวน edge ในกราฟ</li>
-<li><code>graph[i]</code> เป็น <code>pair&lt;int, int&gt;</code> ที่เก็บ edge ที่ <code>i</code> ของกราฟ<br />
-  โดยเก็บเป็น <code>{เลข vertex ด้านหนึ่งของ edge, เลข vertex อีกด้านของ edge}</code></li>
+<li>คือ กราฟที่เส้นเชื่อมมีระบุทิศทางไว้ หรือนั่นก็คือ เส้นเชื่อมเส้นหนึ่งจะสามารถใช้เดินได้จากจุดยอดหนึ่งไปยังอีกจุดยอดได้เท่านั้น แต่จะไม่สามารถใช้ในทิศทางกลับกันได้</li>
 </ul>
-<blockquote>
-<p>Example: Unweighted Graph</p>
-</blockquote>
-<p>กราฟในภาพดังกล่าวสามารถ represent ได้เป็น { {0,1}, {0,2}, {0,3}, {1,2}, {1,4}, {2,4}, {2,5}, {3,5} }
-<img src="../../../assets/graph-representation/edge-list-unweighted.webp" alt="" width="800"></p>
+<h3 id="undirected-graph">กราฟแบบไม่มีทิศทาง (undirected graph)</h3>
 <ul>
-<li>ถ้าจะเก็บ weighted graph ให้ ใช้เป็น <code>vector&lt;pair&lt;pair&lt;int, int&gt;, int&gt;&gt;</code> (ใช้ struct หรือ tuple ก็ได้ แล้วแต่ถนัด)
-  ซึ่ง pair เก็บ <code>{{เลข vertex ด้านหนึ่งของ edge, เลข vertex อีกด้านของ edge}, weight ของ edge นั้น}</code></li>
+<li>คือ กราฟที่เส้นเชื่อมไม่มีระบุทิศทางไว้ หรือนั่นก็คือ เส้นเชื่อมทุกเส้นถูกเชื่อมสามารถใช้เดินทั้งขาไปและขากลับได้เสมอ</li>
 </ul>
-<blockquote>
-<p>Example: Weighted Graph</p>
-</blockquote>
-<p>กราฟในภาพดังกล่าวสามารถ represent ได้เป็น { {{0,1},4}, {{0,2},2}, {{0,3},3}, {{1,2},1}, {{1,4},3}, {{2,4},5}, {{2,5},3}, {{3,5},6} }
-<img src="../../../assets/graph-representation/edge-list-weighted.webp" alt="" width="800"></p>
+<p><img src="../../../assets/graph-terminology/directed-graph-undirected-graph.jpg" alt="" width="700"></p>
+<h3 id="weighted-graph">กราฟถ่วงน้ำหนัก (weighted graph)</h3>
 <ul>
-<li>สําหรับ Edge List ถ้าเก็บ directed graph จําเป็นต้องสนใจลำดับของ vertex ใน pair ด้วย</li>
+<li>คือ กราฟที่เส้นเชื่อมมีระบุน้ำหนักไว้ ซึ่งน้ำหนักในเส้นเชื่อมอาจสื่อถึงความยาว ค่าเดินทาง เป็นต้น</li>
 </ul>
-<p>Space Complexity : <span class="arithmatex">\(\mathcal{O}(m)\)</span></p>
-<h2 id="adjacency-matrix">Adjacency Matrix</h2>
+<h3 id="unweighted-graph">กราฟไม่ถ่วงน้ำหนัก (unweighted graph)</h3>
 <ul>
-<li>ถ้าจะเก็บ weighted graph เก็บกราฟใน <code>int graph[n][n]</code> โดยที่ <code>n</code> คือจำนวน vertex ในกราฟ<ul>
-<li><code>graph[i][j]</code> (row <code>i</code>, column <code>j</code>) แสดงถึง edge จาก vertex <code>i</code> ไป vertex <code>j</code> โดยค่าที่เก็บไว้จะเป็น weight ของ edge นั้น</li>
+<li>คือ กราฟที่เส้นเชื่อมไม่มีระบุน้ำหนักไว้ ซึ่งในบางกรณีอาจมองว่าทุกเส้นเชื่อมมีน้ำหนักเท่ากับ 1 ก็ได้เช่นกัน</li>
+</ul>
+<p><img src="../../../assets/graph-terminology/weighted-graph-unweighted-graph.jpg" alt="" width="700"></p>
+<h3 id="simple-graph">กราฟอย่างง่าย (simple graph)</h3>
+<ul>
+<li>คือ กราฟที่ไม่มีเส้นเชื่อมที่เชื่อมระหว่างจุดยอดเดียวกัน (ไม่มี self loop) และไม่มีคู่ของจุดยอดที่มีเส้นเชื่อมมากกว่าหนึ่งเส้น (ไม่มี multiple edge)</li>
+</ul>
+<h3 id="multigraph">มัลติกราฟ (multigraph)</h3>
+<ul>
+<li>คือ กราฟที่อาจมีเส้นเชื่อมที่เชื่อมระหว่างจุดยอดเดียวกัน (อาจมี self loop) และอาจมีคู่ของจุดยอดที่มีเส้นเชื่อมมากกว่าหนึ่งเส้น (อาจมี multiple edge)</li>
+</ul>
+<p><img src="../../../assets/graph-terminology/simple-graph-multigraph.jpg" alt="" width="700"></p>
+<h3 id="path">วิถี (path)</h3>
+<ul>
+<li>คือ เซตของเส้นเชื่อมในกราฟ ที่ใช้เดินทางจากจุดยอดหนึ่ง ไปหาอีกจุดยอดหนึ่ง โดยระหว่างทางไม่เดินทางผ่านจุดยอดที่ซ้ำกันเลย</li>
+</ul>
+<h3 id="walk">ทางเดิน (walk)</h3>
+<ul>
+<li>คือ ลำดับของจุดยอดและเส้นเชื่อมในกราฟที่ใช้เดินทางจากจุดยอดหนึ่ง ไปหาอีกจุดยอดหนึ่ง โดยระหว่างทางสามารถเดินทางผ่านจุดยอดหรือเส้นเชื่อมซ้ำกันได้</li>
+</ul>
+<h3 id="cycle">วัฏจักร หรือวังวน (cycle)</h3>
+<ul>
+<li>คือ path ที่มีจุดยอดเริ่มต้นและจุดยอดสิ้นสุดเป็นจุดเดียวกัน</li>
+</ul>
+<p><img src="../../../assets/graph-terminology/path-cycle.jpg" alt="" width="700"></p>
+<h3 id="degree">ดีกรี (degree)</h3>
+<ul>
+<li>
+<p>ดีกรีของจุดยอดจุดหนึ่ง คือ จำนวนเส้นเชื่อมที่เชื่อมกับจุดยอดนั้น</p>
+</li>
+<li>
+<p>ในกรณีของกราฟแบบมีทิศทาง จะนับเป็นสองประเภท ได้แก่</p>
+<ul>
+<li>
+<p>ดีกรีเข้า (indegree) คือจำนวนเส้นเชื่อมที่ชี้เข้าหาจุดยอดนั้น</p>
+</li>
+<li>
+<p>ดีกรีออก (outdegree) คือจำนวนเส้นเชื่อมที่ชี้ออกจากจุดยอดนั้น</p>
+</li>
 </ul>
 </li>
-<li>ถ้าไม่มี edge จาก <code>i</code> ไป <code>j</code> ให้ใส่ค่า <code>INF</code> ซึ่งในที่นี้ถูก define ไว้เป็นค่าที่สูงมากๆ ซึ่งความหมายเหมือนมี edge แต่ weight สูงมากๆจนข้ามไม่ได้ (บางครั้งอาจจะใส่ค่า <code>0</code> แล้วแต่ถนัด)</li>
 </ul>
-<blockquote>
-<p>Example:
-<img src="../../../assets/graph-representation/adjacency-matrix-weighted.webp" alt="" width="800"></p>
-</blockquote>
+<p><img src="../../../assets/graph-terminology/degree.jpg" alt="" width="700"></p>
+<h3 id="connected-component">ส่วนประกอบที่เชื่อมกัน (connected component)</h3>
 <ul>
-<li>ถ้าจะเก็บ unweighted Graph ให้ใส่ค่าเป็น 1 เมื่อมี edge และใส่ 0 ถ้าไม่มี edge (ใช้ <code>bool</code> เพื่อใช้ค่า true กับ false แทนได้เหมือนกัน)</li>
-<li>เมื่อเก็บ undirected graph จะต้องเพิ่ม edge หนึ่งใน 2 ทิศทางเสมอ ดังนั้น undirected graph จะมี adjacency matrix ที่สมมาตรเสมอ</li>
+<li>คือ เซตของจุดยอดในกราฟแบบไม่มีทิศทาง ที่ทุกคู่ของจุดยอดในเซตมี path เชื่อมกันเสมอ แต่ไม่มีจุดยอดใดๆที่อยู่นอกเซต ที่เชื่อมกับจุดยอดใดๆในเซตด้วย path ได้เลย</li>
 </ul>
-<p>Space Complexity : <span class="arithmatex">\(\mathcal{O}(n^2)\)</span></p>
-<h2 id="adjacency-list">Adjacency List</h2>
+<p><img src="../../../assets/graph-terminology/connected-components.jpg" alt="" width="400"></p>
+<h3 id="connected-graph">กราฟเชื่อมโยง (connected graph)</h3>
 <ul>
-<li><strong>เป็นรูปแบบที่นิยมใช้มากที่สุด</strong></li>
-<li>เก็บกราฟใน <code>vector&lt;int&gt; graph[n]</code> โดยที่ <code>n</code> คือจำนวน vertex ในกราฟ</li>
-<li><code>graph[i]</code> เป็น vector<int> ที่เก็บข้อมูลของ edge ทั้งหมดที่ชี้ออกจาก vertex <code>i</code> โดยเก็บเป็น เลข vertex ที่แต่ละ edge ชี้ไปหา</li>
+<li>คือ กราฟแบบไม่มีทิศทางที่ทุกคู่ของจุดยอดมี path ที่เชื่อมไปหากันได้เสมอ</li>
 </ul>
-<blockquote>
-<p>Example: Unweighted Graph
-<img src="../../../assets/graph-representation/adjacency-list-unweighted.webp" alt="" width="800"></p>
-</blockquote>
+<h3 id="directed-acyclic-graph-dag">directed acyclic graph (DAG)</h3>
 <ul>
-<li>ถ้าจะเก็บ weighted graph ให้ใช้เป็น <code>vector&lt;pair&lt;int, int&gt;&gt;</code> แทน ซึ่งแต่ละ pair เก็บ <code>{เลข vertex ที่ไปหา, weight ของ edge นั้น}</code></li>
+<li>คือ กราฟแบบมีทิศทางที่ไม่มี directed cycle อยู่เลย</li>
 </ul>
-<blockquote>
-<p>Example: Weighted Graph
-<img src="../../../assets/graph-representation/adjacency-list-weighted.webp" alt="" width="800"></p>
-</blockquote>
+<p><img src="../../../assets/graph-terminology/dag.jpg" alt="" width="400"></p>
+<h3 id="complete-graph">กราฟบริบูรณ์ (complete graph)</h3>
 <ul>
-<li>ถ้าจะเก็บ Undirected Graph ให้ใส่ edge เดียวกันไปทั้ง 2 ด้าน<br />
-  เช่น ตอนจะเพิ่ม edge ที่เชื่อม <code>a</code> กับ <code>b</code> ให้ทำทั้ง <code>graph[a].push_back(b), graph[b].push_back(a);</code></li>
+<li>คือ กราฟที่ทุกคู่ของจุดยอดมีเส้นเชื่อมกันโดยตรงเสมอ</li>
+<li>กราฟบริบูรณ์ที่มี <code>n</code> จุดยอด จะมีเส้นเชื่อมทั้งหมด <code>n(n-1)/2</code> เส้น</li>
 </ul>
-<p>Space Complexity : <span class="arithmatex">\(\mathcal{O}(n + m)\)</span></p>
-<p>โดย <code>m</code> คือจำนวน edge ในกราฟ</p>
+<p><img src="../../../assets/graph-terminology/complete-graph.jpg" alt="" width="300"></p>
+<h3 id="tree">ต้นไม้ (tree)</h3>
+<ul>
+<li>คือ connected graph ที่ไม่มี cycle</li>
+<li>ต้นไม้ที่มีจุดยอด <code>n</code> จุด จะมีเส้นเชื่อม <code>n-1</code> เส้น</li>
+</ul>
+<h3 id="forest">ป่า (forest)</h3>
+<ul>
+<li>คือ กราฟที่มีต้นไม้อยู่หลายต้น หรือกล่าวได้อีกแบบว่า เป็นกราฟที่ทุก connected component คือกราฟต้นไม้</li>
+<li>ป่าที่มีจุดยอดรวมทั้งหมด <code>n</code> จุด และมีต้นไม้อยู่ <code>m</code> ต้น จะมีเส้นเชื่อมรวมทั้งหมด <code>n-m</code> เส้น</li>
+</ul>
+<p><img src="../../../assets/graph-terminology/tree-forest.jpg" alt="" width="800"></p>
 
               </article>
             </div>
@@ -2728,14 +3155,18 @@
       <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.tabs","navigation.expand"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"คัดลอกแล้ว","clipboard.copy":"คัดลอก","clipboard.error":"Could not copy to clipboard","search.result.more.one":"อีกหนึ่งในหน้านี้","search.result.more.other":"# เพิ่มเติมในหน้านี้","search.result.none":"ไม่พบเอกสารที่ตรงกัน","search.result.one":"พบเอกสารที่ตรงกัน","search.result.other":"พบ # เอกสารที่ตรงกัน","search.result.placeholder":"พิมพ์เพื่อเริ่มค้นหา","search.result.term.missing":"ไม่พบ","select.version":"เลือกเวอร์ชัน"},"version":null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.40ef154a.min.js"></script>
+      <script src="../../assets/javascripts/bundle.3509a7a6.min.js"></script>
       
+      
+        <script src="../../js/mermaid-labels.js"></script>
       
         <script src="../../js/problem-filter.js"></script>
       
         <script src="../../js/widgets/bst.js"></script>
       
         <script src="../../js/widgets/coin-change.js"></script>
+      
+        <script src="../../js/widgets/graph.js"></script>
       
         <script src="../../js/widgets/hash-table.js"></script>
       

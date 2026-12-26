@@ -27,7 +27,7 @@
       
       
       <link rel="icon" href="../../assets/logo.png">
-      <meta name="generator" content="zensical-0.1.7">
+      <meta name="generator" content="zensical-0.1.8">
     
     
       
@@ -38,7 +38,7 @@
       
         
       
-      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.8121bb91.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.87aac699.min.css">
       
         
           
@@ -351,7 +351,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../dsa-basic/graph-terminology/" class="md-tabs__link">
+        <a href="../../graph/graph-terminology/" class="md-tabs__link">
           
   
   กราฟ
@@ -2133,7 +2133,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dsa-basic/graph-terminology/" class="md-nav__link">
+      <a href="../../graph/graph-terminology/" class="md-nav__link">
         
   
   
@@ -2160,7 +2160,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dsa-basic/graph-representation/" class="md-nav__link">
+      <a href="../../graph/graph-representation/" class="md-nav__link">
         
   
   
@@ -2187,7 +2187,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../dsa-basic/graph-traversal/" class="md-nav__link">
+      <a href="../../graph/graph-traversal/" class="md-nav__link">
         
   
   
@@ -2249,6 +2249,60 @@
     
   
   Binary Search Tree
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graph/dsu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Disjoint Set Union
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graph/shortest-path/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Shortest Path
 
     
   </span>
@@ -2717,7 +2771,7 @@
     
     <hr>
     <h2 id="_1">คำอธิบาย</h2>
-<p><code>set</code> และ <code>map</code> ใน STL เก็บข้อมูล <strong>เรียงลำดับเสมอ</strong> ค้นหา เพิ่ม และลบได้ใน <span class="arithmatex">\(O(\log n)\)</span> เพราะภายในเป็น <a href="../../graph/binary-search-tree/">Binary Search Tree</a> ที่คุมความสูงไว้ให้</p>
+<p><code>set</code> และ <code>map</code> ใน STL เก็บข้อมูล <strong>เรียงลำดับเสมอ</strong> ค้นหา เพิ่ม และลบได้ใน <span class="arithmatex">\(\mathcal{O}(\log n)\)</span> เพราะภายในเป็น <a href="../../graph/binary-search-tree/">Binary Search Tree</a> ที่คุมความสูงไว้ให้</p>
 <ul>
 <li><code>set</code> เก็บ <strong>key</strong> ที่ไม่ซ้ำกัน เหมือนเซตในคณิตศาสตร์</li>
 <li><code>multiset</code> เหมือน <code>set</code> แต่เก็บค่าซ้ำได้</li>
@@ -2738,7 +2792,7 @@
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="o">*</span><span class="n">s</span><span class="p">.</span><span class="n">rbegin</span><span class="p">();</span><span class="w">         </span><span class="c1">// 10 = ค่ามากสุด</span>
 </span></code></pre></div>
 <h3 id="lower_bound-upper_bound">lower_bound &amp; upper_bound</h3>
-<p>เพราะข้อมูลเรียงอยู่แล้ว จึงหาค่าแรกที่ <span class="arithmatex">\(\geq x\)</span> หรือ <span class="arithmatex">\(&gt; x\)</span> ได้ใน <span class="arithmatex">\(O(\log n)\)</span></p>
+<p>เพราะข้อมูลเรียงอยู่แล้ว จึงหาค่าแรกที่ <span class="arithmatex">\(\geq x\)</span> หรือ <span class="arithmatex">\(&gt; x\)</span> ได้ใน <span class="arithmatex">\(\mathcal{O}(\log n)\)</span></p>
 <div class="language-cpp highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">set</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">};</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">auto</span><span class="w"> </span><span class="n">it</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">s</span><span class="p">.</span><span class="n">lower_bound</span><span class="p">(</span><span class="mi">15</span><span class="p">);</span><span class="w">  </span><span class="c1">// ตัวแรกที่ &gt;= 15</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="o">*</span><span class="n">it</span><span class="p">;</span><span class="w">                  </span><span class="c1">// 20</span>
@@ -2747,7 +2801,7 @@
 </span></code></pre></div>
 <div class="admonition warning">
 <p class="admonition-title">คำเตือน</p>
-<p>ต้องใช้ <code>s.lower_bound(x)</code> ไม่ใช่ <code>lower_bound(s.begin(), s.end(), x)</code> เพราะแบบหลังกับ set ใช้เวลา <span class="arithmatex">\(O(n)\)</span></p>
+<p>ต้องใช้ <code>s.lower_bound(x)</code> ไม่ใช่ <code>lower_bound(s.begin(), s.end(), x)</code> เพราะแบบหลังกับ set ใช้เวลา <span class="arithmatex">\(\mathcal{O}(n)\)</span></p>
 </div>
 <h2 id="multiset">multiset</h2>
 <div class="language-cpp highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">multiset</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">ms</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">};</span>
@@ -2762,7 +2816,7 @@
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">cnt</span><span class="p">[</span><span class="s">"apple"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span><span class="w">          </span><span class="c1">// เพิ่มหรือแก้ค่า</span>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="n">cnt</span><span class="p">[</span><span class="s">"banana"</span><span class="p">]</span><span class="o">++</span><span class="p">;</span><span class="w">           </span><span class="c1">// key ที่ยังไม่มี จะถูกสร้างด้วยค่า 0 ก่อน แล้ว ++ เป็น 1</span>
 </span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="p">[</span><span class="n">key</span><span class="p">,</span><span class="w"> </span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cnt</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">   </span><span class="c1">// เรียงตาม key</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="p">[</span><span class="n">key</span><span class="p">,</span><span class="w"> </span><span class="n">value</span><span class="p">]</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cnt</span><span class="p">){</span><span class="w">   </span><span class="c1">// เรียงตาม key</span>
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">' '</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">'\n'</span><span class="p">;</span>
 </span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="p">}</span>
 </span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="c1">// apple 3</span>
@@ -2787,39 +2841,39 @@
 <tbody>
 <tr>
 <td>insert</td>
-<td><span class="arithmatex">\(O(\log n)\)</span></td>
-<td><span class="arithmatex">\(O(1)\)</span> ท้าย</td>
+<td><span class="arithmatex">\(\mathcal{O}(\log n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(1)\)</span> ท้าย</td>
 </tr>
 <tr>
 <td>ค้นหาว่ามี <span class="arithmatex">\(x\)</span> หรือไม่</td>
-<td><span class="arithmatex">\(O(\log n)\)</span></td>
-<td><span class="arithmatex">\(O(n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(\log n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(n)\)</span></td>
 </tr>
 <tr>
 <td>erase ค่า <span class="arithmatex">\(x\)</span></td>
-<td><span class="arithmatex">\(O(\log n)\)</span></td>
-<td><span class="arithmatex">\(O(n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(\log n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(n)\)</span></td>
 </tr>
 <tr>
 <td>ค่าน้อยสุด/มากสุด</td>
-<td><span class="arithmatex">\(O(1)\)</span></td>
-<td><span class="arithmatex">\(O(n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(1)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(n)\)</span></td>
 </tr>
 <tr>
 <td>ค่าแรกที่ <span class="arithmatex">\(\geq x\)</span></td>
-<td><span class="arithmatex">\(O(\log n)\)</span></td>
-<td><span class="arithmatex">\(O(n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(\log n)\)</span></td>
+<td><span class="arithmatex">\(\mathcal{O}(n)\)</span></td>
 </tr>
 </tbody>
 </table>
-<p>ถ้าไม่ต้องการลำดับ <code>unordered_set</code> และ <code>unordered_map</code> ใช้ hash table (ดูบท <a href="../hash-table/">Hash Table</a>) ซึ่งเร็วกว่า เฉลี่ย <span class="arithmatex">\(O(1)\)</span> ต่อครั้ง</p>
+<p>ถ้าไม่ต้องการลำดับ <code>unordered_set</code> และ <code>unordered_map</code> ใช้ hash table (ดูบท <a href="../hash-table/">Hash Table</a>) ซึ่งเร็วกว่า เฉลี่ย <span class="arithmatex">\(\mathcal{O}(1)\)</span> ต่อครั้ง</p>
 <h2 id="frequency-count">Frequency count</h2>
 <div class="language-cpp highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">vector</span><span class="o">&lt;</span><span class="n">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">words</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="s">"a"</span><span class="p">,</span><span class="w"> </span><span class="s">"b"</span><span class="p">,</span><span class="w"> </span><span class="s">"a"</span><span class="p">,</span><span class="w"> </span><span class="s">"c"</span><span class="p">,</span><span class="w"> </span><span class="s">"b"</span><span class="p">,</span><span class="w"> </span><span class="s">"a"</span><span class="p">};</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">map</span><span class="o">&lt;</span><span class="n">string</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="o">&gt;</span><span class="w"> </span><span class="n">freq</span><span class="p">;</span>
 </span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">string</span><span class="o">&amp;</span><span class="w"> </span><span class="n">w</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">words</span><span class="p">)</span><span class="w"> </span><span class="n">freq</span><span class="p">[</span><span class="n">w</span><span class="p">]</span><span class="o">++</span><span class="p">;</span>
 </span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>
 </span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="n">string</span><span class="w"> </span><span class="n">best</span><span class="p">;</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="p">[</span><span class="n">w</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">freq</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="p">[</span><span class="n">w</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">]</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">freq</span><span class="p">){</span>
 </span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">best</span><span class="p">.</span><span class="n">empty</span><span class="p">()</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">freq</span><span class="p">[</span><span class="n">best</span><span class="p">])</span><span class="w"> </span><span class="n">best</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">w</span><span class="p">;</span>
 </span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="p">}</span>
 </span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">best</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="sc">' '</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">freq</span><span class="p">[</span><span class="n">best</span><span class="p">];</span><span class="w">  </span><span class="c1">// a 3</span>
@@ -2905,14 +2959,18 @@
       <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.tabs","navigation.expand"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"คัดลอกแล้ว","clipboard.copy":"คัดลอก","clipboard.error":"Could not copy to clipboard","search.result.more.one":"อีกหนึ่งในหน้านี้","search.result.more.other":"# เพิ่มเติมในหน้านี้","search.result.none":"ไม่พบเอกสารที่ตรงกัน","search.result.one":"พบเอกสารที่ตรงกัน","search.result.other":"พบ # เอกสารที่ตรงกัน","search.result.placeholder":"พิมพ์เพื่อเริ่มค้นหา","search.result.term.missing":"ไม่พบ","select.version":"เลือกเวอร์ชัน"},"version":null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.40ef154a.min.js"></script>
+      <script src="../../assets/javascripts/bundle.3509a7a6.min.js"></script>
       
+      
+        <script src="../../js/mermaid-labels.js"></script>
       
         <script src="../../js/problem-filter.js"></script>
       
         <script src="../../js/widgets/bst.js"></script>
       
         <script src="../../js/widgets/coin-change.js"></script>
+      
+        <script src="../../js/widgets/graph.js"></script>
       
         <script src="../../js/widgets/hash-table.js"></script>
       
