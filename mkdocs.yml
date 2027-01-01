@@ -70,6 +70,7 @@ nav:
       - Longest Common Subsequence: dp/lcs.md
       - Longest Increasing Subsequence: dp/lis.md
       - Interval DP: dp/interval.md
+      - Digit DP: dp/digit-dp.md
   - โจทย์: problems/index.md
 
 theme:
@@ -168,6 +169,7 @@ extra_javascript:
   - js/problem-filter.js
   - js/widgets/bst.js
   - js/widgets/coin-change.js
+  - js/widgets/digit-dp.js
   - js/widgets/graph.js
   - js/widgets/hash-table.js
   - js/widgets/heap.js

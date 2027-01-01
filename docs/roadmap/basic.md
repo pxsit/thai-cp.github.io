@@ -85,6 +85,7 @@ title: พื้นฐาน (Basic)
 - [Longest Common Subsequence (LCS)](../dp/lcs.md)
 - [Longest Increasing Subsequence (LIS)](../dp/lis.md)
 - [Interval DP](../dp/interval.md)
+- [Digit DP](../dp/digit-dp.md)
 
 ## โจทย์เพิ่มเติม
 
