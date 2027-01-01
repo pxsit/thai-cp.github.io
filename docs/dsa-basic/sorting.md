@@ -112,7 +112,7 @@ long long count_inversions(vector<int> &a, vector<int> &tmp, int l, int r){
 }
 ```
 
-โดยเฉลี่ยใช้เวลา $\mathcal{O}(n \log n)$ แต่ถ้าโชคร้ายได้ pivot เป็นตัวน้อยสุดหรือมากสุดทุกรอบ จะกลายเป็น $\mathcal{O}(n^2)$ การสุ่ม pivot ทำให้กรณีนี้แทบไม่เกิด
+ใช้เวลา $\mathcal{O}(n \log n)$ เท่ากับ merge sort แม้ในกรณีแย่ที่สุด
 
 ## `std::sort`
 
