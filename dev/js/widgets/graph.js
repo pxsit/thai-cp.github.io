@@ -1,4 +1,5 @@
-// Step-through visualisations for DFS, BFS, DSU, Dijkstra, Bellman-Ford and Floyd-Warshall.
+// Step-through visualisations for DFS, BFS, cycle finding, topological sort, Euler tour,
+// DSU, Dijkstra, Bellman-Ford and Floyd-Warshall.
 const GraphWidgets = (() => {
     // Same example graphs as the lessons. pos is [x, y] in the SVG.
     const BASIC = {
@@ -67,6 +68,69 @@ const GraphWidgets = (() => {
             [4, 5],
         ],
         undirected: true,
+    };
+
+    // base: 1 shows vertex i as i + 1, to match lessons that count from 1.
+    const CYCLE = {
+        pos: [
+            [40, 105],
+            [140, 40],
+            [140, 170],
+            [250, 105],
+            [250, 185],
+            [350, 40],
+        ],
+        edges: [
+            [0, 1],
+            [0, 2],
+            [1, 5],
+            [1, 3],
+            [3, 5],
+            [3, 4],
+            [4, 2],
+            [2, 3],
+        ],
+        base: 1,
+    };
+    const COURSES = {
+        pos: [
+            [50, 50],
+            [190, 120],
+            [340, 120],
+            [50, 180],
+            [340, 30],
+            [190, 30],
+        ],
+        edges: [
+            [0, 1],
+            [0, 5],
+            [3, 1],
+            [1, 2],
+            [5, 2],
+            [5, 4],
+        ],
+        base: 1,
+    };
+    const TREE = {
+        pos: [
+            [215, 24],
+            [130, 78],
+            [300, 78],
+            [70, 134],
+            [190, 134],
+            [300, 134],
+            [190, 190],
+        ],
+        edges: [
+            [0, 1],
+            [0, 2],
+            [1, 3],
+            [1, 4],
+            [4, 6],
+            [2, 5],
+        ],
+        undirected: true,
+        base: 1,
     };
 
     const show = (d) => (d === Infinity ? "INF" : String(d));
@@ -156,6 +220,138 @@ const GraphWidgets = (() => {
             }
         }
         push(`${kind} ว่างแล้ว จบการสำรวจ`);
+        return frames;
+    }
+
+    // ---------- cycle finding, topological sort, Euler tour ----------
+    // done: finished vertices, tree: edges on the current DFS path.
+    function cycleFrames({ pos, edges }) {
+        const adj = pos.map(() => []);
+        edges.forEach(([u, v], i) => adj[u].push([v, i]));
+        const color = pos.map(() => 0);
+        const box = [];
+        const tree = [];
+        const frames = [];
+        const push = (note, node, edge, marks = []) =>
+            frames.push({
+                color: [...color],
+                box: [...box],
+                tree: [...tree],
+                done: pos.map((_, v) => v).filter((v) => color[v] === 2),
+                node,
+                edge,
+                marks,
+                note,
+            });
+        const dfs = (u) => {
+            color[u] = 1;
+            box.push(u);
+            push(`เรียก dfs(${u + 1}) และให้ ${u + 1} เป็นสี 1`, u);
+            for (const [v, i] of adj[u]) {
+                if (color[v] === 1) {
+                    const cycle = box.slice(box.indexOf(v));
+                    push(
+                        `จาก ${u + 1} เจอ ${v + 1} ที่เป็นสี 1 จึงได้ cycle ${[...cycle, v].map((x) => x + 1).join(" → ")}`,
+                        u,
+                        i,
+                        cycle,
+                    );
+                    return true;
+                }
+                if (color[v] === 2) {
+                    push(
+                        `จาก ${u + 1} เจอ ${v + 1} ที่เป็นสี 2 ทำเสร็จแล้ว จึงข้าม`,
+                        u,
+                        i,
+                    );
+                    continue;
+                }
+                tree.push(i);
+                if (dfs(v)) return true;
+                tree.pop();
+            }
+            color[u] = 2;
+            box.pop();
+            push(
+                `dfs(${u + 1}) เสร็จ ให้ ${u + 1} เป็นสี 2`,
+                box[box.length - 1],
+            );
+            return false;
+        };
+        push("เริ่มต้น: ทุก vertex เป็นสี 0");
+        for (let s = 0; s < pos.length; s++)
+            if (color[s] === 0 && dfs(s)) return frames;
+        push("ทำครบทุก vertex แล้ว ไม่มี cycle");
+        return frames;
+    }
+
+    function topoFrames({ pos, edges }) {
+        const indeg = pos.map(() => 0);
+        edges.forEach(([, v]) => indeg[v]++);
+        const box = [];
+        const order = [];
+        const frames = [];
+        const push = (note, node, edge) =>
+            frames.push({
+                indeg: [...indeg],
+                box: [...box],
+                order: [...order],
+                node,
+                edge,
+                note,
+            });
+        indeg.forEach((d, v) => d === 0 && box.push(v));
+        push("เริ่มต้น: ใส่ทุกตัวที่ in-degree เป็น 0 ลง queue");
+        while (box.length) {
+            const u = box.shift();
+            order.push(u);
+            push(`หยิบ ${u + 1} ออกมาต่อท้ายลำดับ`, u);
+            edges.forEach(([a, v], i) => {
+                if (a !== u) return;
+                indeg[v]--;
+                if (indeg[v] === 0) box.push(v);
+                push(
+                    `ลบเส้น ${u + 1} → ${v + 1}: in-degree ของ ${v + 1} เหลือ ${indeg[v]}${indeg[v] === 0 ? " จึงใส่ลง queue" : ""}`,
+                    u,
+                    i,
+                );
+            });
+        }
+        push("queue ว่าง และได้ครบทุก vertex แล้ว");
+        return frames;
+    }
+
+    function eulerFrames(graph) {
+        const adj = neighbours(graph);
+        const tin = graph.pos.map(() => 0);
+        const tout = graph.pos.map(() => 0);
+        const order = [];
+        const frames = [];
+        // range: the finished subtree, as positions in order.
+        const push = (note, node, range) =>
+            frames.push({
+                tin: [...tin],
+                tout: [...tout],
+                order: [...order],
+                marks: range ? order.slice(range[0] - 1, range[1]) : [],
+                range,
+                node,
+                note,
+            });
+        const dfs = (u, p) => {
+            order.push(u);
+            tin[u] = order.length;
+            push(`เข้า dfs(${u + 1}): tin[${u + 1}] = ${tin[u]}`, u);
+            for (const [v] of adj[u]) if (v !== p) dfs(v, u);
+            tout[u] = order.length;
+            push(
+                `dfs(${u + 1}) เสร็จ: tout[${u + 1}] = ${tout[u]} subtree ของ ${u + 1} คือตำแหน่ง ${tin[u]} ถึง ${tout[u]}`,
+                u,
+                [tin[u], tout[u]],
+            );
+        };
+        push("เริ่มต้น: ยังไม่ได้แจกหมายเลข");
+        dfs(0, -1);
         return frames;
     }
 
@@ -426,7 +622,7 @@ const GraphWidgets = (() => {
     ) {
         const nodes = graph.pos.map((at, v) => ({
             at,
-            label: v,
+            label: v + (graph.base ?? 0),
             cls:
                 v === node || marks.includes(v)
                     ? "is-hl"
@@ -446,8 +642,8 @@ const GraphWidgets = (() => {
 
     const cell = (value, cls = "") =>
         `<td${cls ? ` class="${cls}"` : ""}>${value}</td>`;
-    const head = (label, n) =>
-        `<tr><th scope="col">${label}</th>${Array.from({ length: n }, (_, i) => `<th scope="col">${i}</th>`).join("")}</tr>`;
+    const head = (label, n, base = 0) =>
+        `<tr><th scope="col">${label}</th>${Array.from({ length: n }, (_, i) => `<th scope="col">${i + base}</th>`).join("")}</tr>`;
     const row = (label, cells) =>
         `<tr><th scope="row">${label}</th>${cells.join("")}</tr>`;
     const table = (header, rows) =>
@@ -498,6 +694,75 @@ const GraphWidgets = (() => {
             box.map((v) => `<span class="sq-item">${v}</span>`).join("") ||
             "<em>ว่าง</em>";
         return `<div class="gw-box"><strong>${label}</strong> ${items}</div>`;
+    }
+
+    const oneBased = (list) => list.map((v) => v + 1);
+
+    function cycleTable(f) {
+        return (
+            table(head("vertex", f.color.length, 1), [
+                row(
+                    "color",
+                    f.color.map((c, v) =>
+                        cell(
+                            c,
+                            v === f.node
+                                ? "is-current"
+                                : c === 2
+                                  ? "is-path"
+                                  : "",
+                        ),
+                    ),
+                ),
+            ]) + boxView("call stack (ล่าง → บน):", oneBased(f.box))
+        );
+    }
+
+    function topoTable(graph, f) {
+        const changed = f.edge === undefined ? -1 : graph.edges[f.edge][1];
+        return (
+            table(head("vertex", f.indeg.length, 1), [
+                row(
+                    "in-degree",
+                    f.indeg.map((d, v) =>
+                        cell(
+                            d,
+                            v === changed
+                                ? "is-current"
+                                : f.order.includes(v)
+                                  ? "is-path"
+                                  : "",
+                        ),
+                    ),
+                ),
+            ]) +
+            boxView("queue (หน้า → หลัง):", oneBased(f.box)) +
+            boxView("ลำดับที่ได้:", oneBased(f.order))
+        );
+    }
+
+    function eulerTable(f) {
+        const n = f.tin.length;
+        const [from, to] = f.range ?? [0, -1];
+        const times = (list) =>
+            list.map((t, v) => cell(t || "", v === f.node ? "is-current" : ""));
+        return (
+            table(head("vertex", n, 1), [
+                row("tin", times(f.tin)),
+                row("tout", times(f.tout)),
+            ]) +
+            table(head("ตำแหน่ง", n, 1), [
+                row(
+                    "vertex",
+                    Array.from({ length: n }, (_, i) =>
+                        cell(
+                            i < f.order.length ? f.order[i] + 1 : "",
+                            i + 1 >= from && i + 1 <= to ? "is-current" : "",
+                        ),
+                    ),
+                ),
+            ])
+        );
     }
 
     // ---------- page ----------
@@ -691,6 +956,30 @@ const GraphWidgets = (() => {
                 "queue (หน้า → หลัง):",
                 searchFrames(SEARCH, "queue"),
             )(root),
+        "directed-cycle": (root) =>
+            mountSteps(
+                root,
+                CYCLE,
+                cycleFrames(CYCLE),
+                cycleTable,
+                (f) => f.marks,
+            ),
+        "topological-sort": (root) =>
+            mountSteps(
+                root,
+                COURSES,
+                topoFrames(COURSES),
+                (f) => topoTable(COURSES, f),
+                () => [],
+            ),
+        "euler-tour": (root) =>
+            mountSteps(
+                root,
+                TREE,
+                eulerFrames(TREE),
+                eulerTable,
+                (f) => f.marks,
+            ),
         dsu: mountDsu,
         dijkstra: (root) =>
             mountSteps(
@@ -712,6 +1001,12 @@ const GraphWidgets = (() => {
         BELLMAN,
         NEGATIVE,
         SEARCH,
+        CYCLE,
+        COURSES,
+        TREE,
+        cycleFrames,
+        topoFrames,
+        eulerFrames,
         dfsFrames,
         searchFrames,
         newDsu,
