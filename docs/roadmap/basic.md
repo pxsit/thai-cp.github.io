@@ -49,15 +49,16 @@ title: พื้นฐาน (Basic)
 
 - [Complexity Analysis](../dsa-basic/complexity.md)
 - [Intro to Data Structures](../dsa-basic/intro-ds.md)
-- [Recursion](../dsa-basic/recursion.md)
 - [Binary Search](../dsa-basic/binary-search.md)
 - [Sorting Algorithms](../dsa-basic/sorting.md)
 - [Prefix Sum](../dsa-basic/prefix-sum.md)
-- [Linked List](../dsa-basic/linked-list.md)
 - [Stack](../dsa-basic/stack.md)
 - [Queue](../dsa-basic/queue.md)
+- [Linked List](../dsa-basic/linked-list.md)
+- [Recursion](../dsa-basic/recursion.md)
+- [Greedy](../dsa-basic/greedy.md)
 
-## โครงสร้างข้อมูล
+## โครงสร้างข้อมูลขั้นสูง
 
 - [Heap](../data-structures/heap.md)
 - [Priority Queue](../data-structures/priority-queue.md)
@@ -84,10 +85,6 @@ title: พื้นฐาน (Basic)
 - [Longest Common Subsequence (LCS)](../dp/lcs.md)
 - [Longest Increasing Subsequence (LIS)](../dp/lis.md)
 - [Interval DP](../dp/interval.md)
-
-## เทคนิคอื่น ๆ
-
-- [Greedy](../misc/greedy.md)
 
 ## โจทย์เพิ่มเติม
 

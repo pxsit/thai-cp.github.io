@@ -40,14 +40,15 @@ nav:
   - โครงสร้างข้อมูลและอัลกอริทึมพื้นฐาน:
       - Complexity Analysis: dsa-basic/complexity.md
       - Intro to Data Structures: dsa-basic/intro-ds.md
-      - Recursion: dsa-basic/recursion.md
       - Binary Search: dsa-basic/binary-search.md
       - Sorting Algorithms: dsa-basic/sorting.md
       - Prefix Sum: dsa-basic/prefix-sum.md
-      - Linked List: dsa-basic/linked-list.md
       - Stack: dsa-basic/stack.md
       - Queue: dsa-basic/queue.md
-  - โครงสร้างข้อมูล:
+      - Linked List: dsa-basic/linked-list.md
+      - Recursion: dsa-basic/recursion.md
+      - Greedy: dsa-basic/greedy.md
+  - โครงสร้างข้อมูลขั้นสูง:
       - Heap: data-structures/heap.md
       - Priority Queue: data-structures/priority-queue.md
       - Set & Map: data-structures/set-map.md
@@ -66,11 +67,9 @@ nav:
       - Grid DP: dp/grid-dp.md
       - Knapsack: dp/knapsack.md
       - Advanced Knapsack: dp/knapsack-advanced.md
-      - LCS: dp/lcs.md
-      - LIS: dp/lis.md
+      - Longest Common Subsequence: dp/lcs.md
+      - Longest Increasing Subsequence: dp/lis.md
       - Interval DP: dp/interval.md
-  - อื่น ๆ:
-      - Greedy: misc/greedy.md
   - โจทย์: problems/index.md
 
 theme:
@@ -105,9 +104,10 @@ theme:
 # listing plugins turns off the default ones, so search has to be named
 plugins:
   - search
-  # the beginner lessons used to live under prog-basic/
+  # old URLs of pages that have moved
   - redirects:
       redirect_maps:
+        misc/greedy.md: dsa-basic/greedy.md
         prog-basic/index.md: beginner/general/intro.md
         prog-basic/run-code.md: beginner/general/run-code.md
         prog-basic/c/array.md: beginner/c/array.md
