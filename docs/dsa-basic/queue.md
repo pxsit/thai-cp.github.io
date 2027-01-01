@@ -264,3 +264,7 @@ dq.pop_front();    // 1
 ## โจทย์
 
 - [Josephus Problem I](https://cses.fi/problemset/task/2162)
+
+---
+
+Widget และหัวข้อ Deque ดัดแปลงจาก [Stack & Queue](https://tossatree.com/cp-website/2010_stack-queue.html) โดย Tossaporn Saengja ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/))

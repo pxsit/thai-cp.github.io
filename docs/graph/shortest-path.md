@@ -429,3 +429,7 @@ int main(){
 
 - [VisuAlgo: Single-Source Shortest Paths](https://visualgo.net/en/sssp) (มีภาพเคลื่อนไหวให้ลองกด)
 - [CP-Algorithms: Dijkstra](https://cp-algorithms.com/graph/dijkstra.html) (ภาษาอังกฤษ)
+
+---
+
+เนื้อหาส่วน weighted shortest path ดัดแปลงจาก [Graph Algorithm](https://tossatree.com/cp-website/3100_graph-algorithm.html) โดย Tossaporn Saengja ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/))

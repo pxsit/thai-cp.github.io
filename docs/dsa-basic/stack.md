@@ -252,3 +252,7 @@ bool valid(const string& s){
 - [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)
 - [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
 - [CF 5C: Longest Regular Bracket Sequence](https://codeforces.com/problemset/problem/5/C)
+
+---
+
+Widget และหัวข้อการประยุกต์ใช้ ดัดแปลงจาก [Stack & Queue](https://tossatree.com/cp-website/2010_stack-queue.html) โดย Tossaporn Saengja ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/))

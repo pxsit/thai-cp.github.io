@@ -213,3 +213,7 @@ int main(){
 ## อ่านเพิ่มเติม
 
 - [VisuAlgo: Union-Find](https://visualgo.net/en/ufds)
+
+---
+
+เนื้อหาส่วน Union-Find ดัดแปลงจาก [Graph Algorithm](https://tossatree.com/cp-website/3100_graph-algorithm.html) โดย Tossaporn Saengja ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/))
