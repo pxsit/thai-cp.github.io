@@ -2,6 +2,12 @@
     "python.analysis.typeCheckingMode": "basic",
     "files.insertFinalNewline": true,
     "editor.formatOnSave": true,
+    "yaml.customTags": [
+        "!ENV sequence:string",
+        "tag:yaml.org,2002:python/name:pymdownx.superfences.fence_code_format",
+        "tag:yaml.org,2002:python/name:material.extensions.emoji.twemoji",
+        "tag:yaml.org,2002:python/name:material.extensions.emoji.to_svg"
+    ],
     "[python]": {
         "editor.defaultFormatter": "charliermarsh.ruff"
     },
