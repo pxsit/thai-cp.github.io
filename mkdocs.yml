@@ -57,8 +57,11 @@ nav:
       - Introduction to Graph: graph/graph-terminology.md
       - Graph Representation: graph/graph-representation.md
       - Graph Traversal: graph/graph-traversal.md
+      - Cycle Finding: graph/cycle-finding.md
+      - Topological Sort: graph/topological-sort.md
       - Binary Tree: graph/binary-tree.md
       - Binary Search Tree: graph/binary-search-tree.md
+      - Euler Tour: graph/euler-tour.md
       - Disjoint Set Union: graph/dsu.md
       - Shortest Path: graph/shortest-path.md
       - Minimum Spanning Tree: graph/mst.md
