@@ -57,7 +57,7 @@ graph TB
 - ถ้า tree **สมดุล** (balanced) $h \approx \log_{2}n$ ทุก operation เป็น $\mathcal{O}(\log n)$
 - ถ้าใส่ค่าที่ **เรียงแล้ว** เช่น 10, 20, 30, … ทุกค่าจะต่อไปทางขวาเรื่อย ๆ จน tree กลายเป็นเส้นตรง $h = n - 1$ ทุก operation ช้าเป็น $\mathcal{O}(n)$
 
-[`set` และ `map`](../data-structures/set-map.md) ใน STL เป็น BST ที่ปรับตัวเองให้สมดุลเสมอ ในการแข่งขันจึงแทบไม่ต้องเขียน BST เอง
+[`set` และ `map`](../dsa-adv/set-map.md) ใน STL เป็น BST ที่ปรับตัวเองให้สมดุลเสมอ ในการแข่งขันจึงแทบไม่ต้องเขียน BST เอง
 
 ## Implementation
 

@@ -10,11 +10,11 @@ author: Tossaporn Saengja
 
 ```mermaid
 graph LR
-    A([A, p=2]) --> pq[priority queue]
-    B([B, p=8]) --> pq
-    C([C, p=4]) --> pq
-    D([D, p=1]) --> pq
-    pq -- pop --> out([B, p=8])
+    A([A, p = 2]) --> pq[priority queue]
+    B([B, p = 8]) --> pq
+    C([C, p = 4]) --> pq
+    D([D, p = 1]) --> pq
+    pq -- pop --> out([B, p = 8])
 ```
 
 B ถูกนำออกก่อน เพราะมี priority สูงสุด แม้ไม่ได้เข้ามาก่อน

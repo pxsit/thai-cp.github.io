@@ -47,12 +47,12 @@ nav:
       - Queue: dsa-basic/queue.md
       - Linked List: dsa-basic/linked-list.md
       - Recursion: dsa-basic/recursion.md
-      - Greedy: dsa-basic/greedy.md
-  - โครงสร้างข้อมูลขั้นสูง:
-      - Heap: data-structures/heap.md
-      - Priority Queue: data-structures/priority-queue.md
-      - Set & Map: data-structures/set-map.md
-      - Hash Table: data-structures/hash-table.md
+  - โครงสร้างข้อมูลและอัลกอริทึมขั้นสูง:
+      - Greedy: dsa-adv/greedy.md
+      - Heap: dsa-adv/heap.md
+      - Priority Queue: dsa-adv/priority-queue.md
+      - Set & Map: dsa-adv/set-map.md
+      - Hash Table: dsa-adv/hash-table.md
   - กราฟ:
       - Introduction to Graph: graph/graph-terminology.md
       - Graph Representation: graph/graph-representation.md
@@ -111,7 +111,12 @@ plugins:
   # old URLs of pages that have moved
   - redirects:
       redirect_maps:
-        misc/greedy.md: dsa-basic/greedy.md
+        misc/greedy.md: dsa-adv/greedy.md
+        dsa-basic/greedy.md: dsa-adv/greedy.md
+        data-structures/heap.md: dsa-adv/heap.md
+        data-structures/priority-queue.md: dsa-adv/priority-queue.md
+        data-structures/set-map.md: dsa-adv/set-map.md
+        data-structures/hash-table.md: dsa-adv/hash-table.md
         prog-basic/index.md: beginner/general/intro.md
         prog-basic/run-code.md: beginner/general/run-code.md
         prog-basic/c/array.md: beginner/c/array.md

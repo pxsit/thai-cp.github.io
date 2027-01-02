@@ -86,7 +86,7 @@ int main(){
 
 ### [Lexicographical Order](https://atcoder.jp/contests/abc223/tasks/abc223_d)
 
-ทุกตัวใน queue หยิบก่อนได้ทั้งนั้น ถ้าโจทย์อยากได้ลำดับที่น้อยที่สุดตามพจนานุกรม ก็หยิบเลขน้อยสุดก่อน แค่เปลี่ยน `queue` เป็น [priority queue](../data-structures/priority-queue.md) แบบ min-heap
+ทุกตัวใน queue หยิบก่อนได้ทั้งนั้น ถ้าโจทย์อยากได้ลำดับที่น้อยที่สุดตามพจนานุกรม ก็หยิบเลขน้อยสุดก่อน แค่เปลี่ยน `queue` เป็น [priority queue](../dsa-adv/priority-queue.md) แบบ min-heap
 
 ```cpp
 priority_queue<int, vector<int>, greater<int>> q;

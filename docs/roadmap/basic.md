@@ -56,14 +56,14 @@ title: พื้นฐาน (Basic)
 - [Queue](../dsa-basic/queue.md)
 - [Linked List](../dsa-basic/linked-list.md)
 - [Recursion](../dsa-basic/recursion.md)
-- [Greedy](../dsa-basic/greedy.md)
 
-## โครงสร้างข้อมูลขั้นสูง
+## โครงสร้างข้อมูลและอัลกอริทึมขั้นสูง
 
-- [Heap](../data-structures/heap.md)
-- [Priority Queue](../data-structures/priority-queue.md)
-- [Set & Map](../data-structures/set-map.md)
-- [Hash Table](../data-structures/hash-table.md)
+- [Greedy](../dsa-adv/greedy.md)
+- [Heap](../dsa-adv/heap.md)
+- [Priority Queue](../dsa-adv/priority-queue.md)
+- [Set & Map](../dsa-adv/set-map.md)
+- [Hash Table](../dsa-adv/hash-table.md)
 
 ## กราฟ
 
