@@ -68,6 +68,7 @@ title: พื้นฐาน (Basic)
 
 - [Two Pointers](../dsa-adv/two-pointers.md)
 - [Coordinate Compression](../dsa-adv/coordinate-compression.md)
+- [Sweep Line](../dsa-adv/sweep-line.md)
 - [Greedy](../dsa-adv/greedy.md)
 - [Heap](../dsa-adv/heap.md)
 - [Priority Queue](../dsa-adv/priority-queue.md)
