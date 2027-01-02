@@ -5,13 +5,31 @@
 {% block extrahead %}
     {{ super() }}
     {% if page.content and 'class="mermaid"' in page.content %}
-        <link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/@mermaid-js/tiny@12.4.1/dist/mermaid.tiny.js">
+        <link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/@mermaid-js/tiny@12/dist/mermaid.tiny.js">
+    {% endif %}
+    {% if page.content and 'class="arithmatex"' in page.content %}
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0/dist/katex.min.css">
+        <link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/katex@0/dist/katex.min.js">
+        {# keep the raw TeX out of sight until it is rendered #}
+        <style>.arithmatex:not(:has(.katex, .katex-error)) { visibility: hidden }</style>
     {% endif %}
 {% endblock %}
 
 {% block scripts %}
     {% if page.content and 'class="mermaid"' in page.content %}
-        <script src="https://cdn.jsdelivr.net/npm/@mermaid-js/tiny@12.4.1/dist/mermaid.tiny.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@mermaid-js/tiny@12/dist/mermaid.tiny.js"></script>
+    {% endif %}
+    {% if page.content and 'class="arithmatex"' in page.content %}
+        <script src="https://cdn.jsdelivr.net/npm/katex@0/dist/katex.min.js"></script>
+        <script>
+            document.querySelectorAll(".arithmatex").forEach((el) => {
+                const tex = el.textContent.trim();
+                katex.render(tex.slice(2, -2), el, {
+                    displayMode: tex.startsWith("\\["),
+                    throwOnError: false,
+                });
+            });
+        </script>
     {% endif %}
     {{ super() }}
 {% endblock %}

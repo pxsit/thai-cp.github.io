@@ -180,7 +180,6 @@ extra_javascript:
   - js/widgets/knapsack-1d.js
   - js/widgets/recursion-tree.js
   - js/widgets/stack-queue.js
-  - https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js
 
 extra:
   analytics:
