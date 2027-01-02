@@ -8,10 +8,16 @@ author: Tossaporn Saengja
 - Priority queue คล้าย queue แต่สมาชิกแต่ละตัวมี **priority** และตัวที่ priority สูงสุดจะถูกนำออกก่อนเสมอ ไม่ว่าจะเข้ามาเมื่อไร
 - ถ้า priority เท่ากัน STL **ระบุไม่ได้** ว่าตัวไหนออกก่อน
 
-<figure markdown="span">
-  ![B ถูกนำออกก่อน เพราะมี priority สูงสุด (p=8) แม้ไม่ได้เข้ามาก่อน](../assets/diagrams/priority-queue.svg){ .diagram }
-  <figcaption>B ถูกนำออกก่อน เพราะมี priority สูงสุด (p=8) แม้ไม่ได้เข้ามาก่อน</figcaption>
-</figure>
+```mermaid
+graph LR
+    A([A, p=2]) --> pq[priority queue]
+    B([B, p=8]) --> pq
+    C([C, p=4]) --> pq
+    D([D, p=1]) --> pq
+    pq -- pop --> out([B, p=8])
+```
+
+B ถูกนำออกก่อน เพราะมี priority สูงสุด แม้ไม่ได้เข้ามาก่อน
 
 ## Operations
 

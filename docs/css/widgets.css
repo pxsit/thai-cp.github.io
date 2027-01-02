@@ -27,12 +27,6 @@
     --memo-border: #6cc785;
 }
 
-/* The diagrams are drawn on white: invert them in dark mode, keeping hues. */
-[data-md-color-scheme="slate"] .diagram {
-    filter: invert(1) hue-rotate(180deg);
-    mix-blend-mode: screen;
-}
-
 .widget {
     border: 1px solid var(--border-strong);
     border-left: 4px solid var(--nav-accent);

@@ -7,10 +7,17 @@ author: Tossaporn Saengja
 
 **Tree** คือโครงสร้างข้อมูลแบบลำดับชั้น (hierarchical) ต่างจาก array, linked list, stack และ queue ที่เป็นเชิงเส้น **Binary tree** คือ tree ที่แต่ละ node มีลูกได้ไม่เกินสองตัว เรียกว่า **left child** และ **right child**
 
-<figure markdown="span">
-  ![Binary tree: L และ R เป็นลูกซ้ายและลูกขวาของ root](../assets/diagrams/binary-tree.svg){ .diagram }
-  <figcaption>Binary tree: L และ R เป็นลูกซ้ายและลูกขวาของ root</figcaption>
-</figure>
+```mermaid
+graph TB
+    root((root)) --- L((L))
+    root --- R((R))
+    L --- A((A))
+    L --- B((B))
+    R --- C((C))
+    R --- D((D))
+```
+
+L และ R เป็นลูกซ้ายและลูกขวาของ root
 
 ## คำศัพท์
 

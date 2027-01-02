@@ -9,10 +9,16 @@ Array เข้าถึงช่องที่ $i$ ได้ใน $\mathcal{O
 
 **Hash table** แก้ปัญหานี้ด้วย **hash function** ซึ่งแปลง key ใด ๆ เป็นหมายเลขช่องของ array แล้วเก็บข้อมูลไว้ที่ช่องนั้น จึงค้นหา เพิ่ม และลบคู่ key-value ได้เฉลี่ย $\mathcal{O}(1)$
 
-<figure markdown="span">
-  ![Hash table แบบ chaining: key ที่ได้ช่องเดียวกันถูกเก็บต่อกันเป็น list](../assets/diagrams/hash-table.svg){ .diagram }
-  <figcaption>Hash table แบบ chaining: key ที่ได้ช่องเดียวกันถูกเก็บต่อกันเป็น list</figcaption>
-</figure>
+```mermaid
+graph LR
+    apple([apple]) --> h[hash function]
+    cat([cat]) --> h
+    car([car]) --> h
+    h --> b0[ช่อง 0] --> v0([apple])
+    h --> b2[ช่อง 2] --> v1([cat]) --> v2([car])
+```
+
+key ที่ได้ช่องเดียวกันถูกเก็บต่อกันเป็น list เรียกว่า chaining
 
 การหาช่องมีสองขั้นตอน
 
