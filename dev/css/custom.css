@@ -107,3 +107,22 @@
         flex-basis: auto;
     }
 }
+
+/* Hide diagram source until Mermaid replaces it. The theme empties the class
+   while rendering, hence [class=""]. Shown after 5s in case Mermaid never loads. */
+pre.mermaid,
+pre[class=""] {
+    animation: mermaid-source 5s step-end backwards;
+}
+
+@keyframes mermaid-source {
+    from {
+        visibility: hidden;
+    }
+}
+
+/* wide formulas scroll instead of overflowing on phones */
+.katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+}

@@ -64,18 +64,6 @@
         <loc>http://pasit.site/thai-cp.github.io/dev/beginner/general/run-code/</loc>
       </url>
       <url>
-        <loc>http://pasit.site/thai-cp.github.io/dev/data-structures/hash-table/</loc>
-      </url>
-      <url>
-        <loc>http://pasit.site/thai-cp.github.io/dev/data-structures/heap/</loc>
-      </url>
-      <url>
-        <loc>http://pasit.site/thai-cp.github.io/dev/data-structures/priority-queue/</loc>
-      </url>
-      <url>
-        <loc>http://pasit.site/thai-cp.github.io/dev/data-structures/set-map/</loc>
-      </url>
-      <url>
         <loc>http://pasit.site/thai-cp.github.io/dev/dp/digit-dp/</loc>
       </url>
       <url>
@@ -100,13 +88,40 @@
         <loc>http://pasit.site/thai-cp.github.io/dev/dp/lis/</loc>
       </url>
       <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/coordinate-compression/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/greedy/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/hash-table/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/heap/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/monotonic-deque/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/monotonic-stack/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/priority-queue/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/set-map/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/sweep-line/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-adv/two-pointers/</loc>
+      </url>
+      <url>
         <loc>http://pasit.site/thai-cp.github.io/dev/dsa-basic/binary-search/</loc>
       </url>
       <url>
         <loc>http://pasit.site/thai-cp.github.io/dev/dsa-basic/complexity/</loc>
-      </url>
-      <url>
-        <loc>http://pasit.site/thai-cp.github.io/dev/dsa-basic/greedy/</loc>
       </url>
       <url>
         <loc>http://pasit.site/thai-cp.github.io/dev/dsa-basic/intro-ds/</loc>
@@ -170,6 +185,18 @@
       </url>
       <url>
         <loc>http://pasit.site/thai-cp.github.io/dev/graph/topological-sort/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/math/combinatorics/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/math/gcd/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/math/modular-arithmetic/</loc>
+      </url>
+      <url>
+        <loc>http://pasit.site/thai-cp.github.io/dev/math/prime/</loc>
       </url>
       <url>
         <loc>http://pasit.site/thai-cp.github.io/dev/problems/</loc>

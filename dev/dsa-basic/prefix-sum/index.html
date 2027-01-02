@@ -83,6 +83,15 @@
 
     
     
+    
+    
+    
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0/dist/katex.min.css">
+        <link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/katex@0/dist/katex.min.js">
+        
+        <style>.arithmatex:not(:has(.katex, .katex-error)) { visibility: hidden }</style>
+    
+
   </head>
   
   
@@ -329,10 +338,32 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../data-structures/heap/" class="md-tabs__link">
+        <a href="../../math/gcd/" class="md-tabs__link">
           
   
-  โครงสร้างข้อมูลขั้นสูง
+  คณิตศาสตร์
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../dsa-adv/two-pointers/" class="md-tabs__link">
+          
+  
+  โครงสร้างข้อมูลและอัลกอริทึมขั้นสูง
 
         </a>
       </li>
@@ -1741,6 +1772,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#difference-array" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Difference Array
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1748,6 +1790,34 @@
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="โจทย์เพิ่มเติม">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#prefix-sum" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Prefix Sum
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#difference-array_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Difference Array
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1868,33 +1938,6 @@
 
                 
               
-                
-                  
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../greedy/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Greedy
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-                
-              
             </ul>
           </nav>
         
@@ -1933,7 +1976,7 @@
   <span class="md-ellipsis">
     
   
-  โครงสร้างข้อมูลขั้นสูง
+  คณิตศาสตร์
 
     
   </span>
@@ -1949,7 +1992,7 @@
               <span class="md-nav__icon md-icon"></span>
               
   
-  โครงสร้างข้อมูลขั้นสูง
+  คณิตศาสตร์
 
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
@@ -1961,14 +2004,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../data-structures/heap/" class="md-nav__link">
+      <a href="../../math/gcd/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Heap
+  GCD & LCM
 
     
   </span>
@@ -1988,14 +2031,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../data-structures/priority-queue/" class="md-nav__link">
+      <a href="../../math/prime/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Priority Queue
+  Prime Numbers
 
     
   </span>
@@ -2015,14 +2058,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../data-structures/set-map/" class="md-nav__link">
+      <a href="../../math/modular-arithmetic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Set & Map
+  Modular Arithmetic
 
     
   </span>
@@ -2042,14 +2085,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../data-structures/hash-table/" class="md-nav__link">
+      <a href="../../math/combinatorics/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Hash Table
+  Combinatorics
 
     
   </span>
@@ -2100,7 +2143,7 @@
   <span class="md-ellipsis">
     
   
-  กราฟ
+  โครงสร้างข้อมูลและอัลกอริทึมขั้นสูง
 
     
   </span>
@@ -2113,6 +2156,335 @@
         
           <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
             <label class="md-nav__title" for="__nav_7">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  โครงสร้างข้อมูลและอัลกอริทึมขั้นสูง
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/two-pointers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Two Pointers
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/monotonic-stack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Monotonic Stack
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/monotonic-deque/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Monotonic Deque
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/coordinate-compression/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coordinate Compression
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/sweep-line/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sweep Line
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/greedy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Greedy
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/heap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Heap
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/priority-queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Priority Queue
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/set-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Set & Map
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dsa-adv/hash-table/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hash Table
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  กราฟ
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_8">
               <span class="md-nav__icon md-icon"></span>
               
   
@@ -2446,10 +2818,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
             
   
   
@@ -2467,8 +2839,8 @@
           </label>
         
         
-          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-            <label class="md-nav__title" for="__nav_8">
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_9">
               <span class="md-nav__icon md-icon"></span>
               
   
@@ -2854,6 +3226,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#difference-array" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Difference Array
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2861,6 +3244,34 @@
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="โจทย์เพิ่มเติม">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#prefix-sum" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Prefix Sum
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#difference-array_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Difference Array
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -3079,16 +3490,79 @@ p[r][c] = a[r][c] + p[r-1][c] + p[r][c-1] - p[r-1][c-1]
 </span><span id="__span-3-21"><a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a><span class="p">}</span>
 </span></code></pre></div>
 <p>สร้างตารางใช้ <span class="arithmatex">\(\mathcal{O}(nm)\)</span> หลังจากนั้นตอบได้คำถามละ <span class="arithmatex">\(\mathcal{O}(1)\)</span></p>
+<h2 id="difference-array">Difference Array</h2>
+<p>มี array ยาว <span class="arithmatex">\(n\)</span> และคำสั่ง <span class="arithmatex">\(q\)</span> ครั้ง แต่ละครั้งให้บวก <span class="arithmatex">\(x\)</span> เข้าไปในทุกตัวตั้งแต่ตำแหน่ง <span class="arithmatex">\(l\)</span> ถึง <span class="arithmatex">\(r\)</span> เมื่อทำครบทุกคำสั่งแล้ว ให้ตอบค่าของทุกตำแหน่ง</p>
+<p>ถ้าบวกทีละตัวจะใช้เวลา <span class="arithmatex">\(\mathcal{O}(nq)\)</span></p>
+<p>เราจดแค่จุดที่ค่าเปลี่ยนก็พอ คือ <code>d[l] += x</code> และ <code>d[r + 1] -= x</code> เมื่อครบทุกคำสั่งแล้วทำ prefix sum ของ <code>d</code> หนึ่งครั้ง จะได้ค่าที่ต้องบวกเพิ่มในแต่ละตำแหน่ง</p>
+<p>เช่น <span class="arithmatex">\(n = 5\)</span> บวก 3 ที่ตำแหน่ง 2 ถึง 4 แล้วบวก 2 ที่ตำแหน่ง 1 ถึง 3</p>
+<table>
+<thead>
+<tr>
+<th>index</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>d</code></td>
+<td>2</td>
+<td>3</td>
+<td>0</td>
+<td>-2</td>
+<td>-3</td>
+</tr>
+<tr>
+<td>prefix sum ของ <code>d</code></td>
+<td>2</td>
+<td>5</td>
+<td>5</td>
+<td>3</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;bits/stdc++.h&gt;</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(){</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">q</span><span class="p">;</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">    </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">q</span><span class="p">;</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">    </span><span class="n">vector</span><span class="o">&lt;</span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="o">&gt;</span><span class="w"> </span><span class="n">a</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">d</span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="w">  </span><span class="c1">// r + 1 อาจเท่ากับ n + 1</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">a</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">q</span><span class="o">--</span><span class="p">){</span>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">l</span><span class="p">,</span><span class="w"> </span><span class="n">r</span><span class="p">;</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">        </span><span class="kt">long</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="w">        </span><span class="n">cin</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">l</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="w">        </span><span class="n">d</span><span class="p">[</span><span class="n">l</span><span class="p">]</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="w">        </span><span class="n">d</span><span class="p">[</span><span class="n">r</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="w">        </span><span class="n">d</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">d</span><span class="p">[</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span>
+</span><span id="__span-4-18"><a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="w">        </span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">a</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">d</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">" "</span><span class="p">;</span>
+</span><span id="__span-4-19"><a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-4-20"><a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>ใช้เวลา <span class="arithmatex">\(\mathcal{O}(n + q)\)</span></p>
 <h2 id="_6">โจทย์เพิ่มเติม</h2>
+<h3 id="prefix-sum">Prefix Sum</h3>
 <ul>
 <li><a href="https://cses.fi/problemset/task/1646">Static Range Sum Queries</a></li>
 <li><a href="https://programming.in.th/tasks/1024">Factory</a></li>
 <li><a href="https://programming.in.th/tasks/1077">กุญแจ (2 มิติ)</a></li>
 <li><a href="https://cses.fi/problemset/task/1652">Forest Queries (2 มิติ)</a></li>
-<li><a href="https://codeforces.com/problemset/problem/295/A">CF 295A: Greg and Array (difference array)</a></li>
 <li><a href="https://cses.fi/problemset/task/1662">Subarray Divisibility</a></li>
 <li><a href="https://codeforces.com/problemset/problem/466/C">CF 466C: Number of Ways</a></li>
+</ul>
+<h3 id="difference-array_1">Difference Array</h3>
+<ul>
+<li><a href="https://atcoder.jp/contests/abc183/tasks/abc183_d">ABC183 D: Water Heater</a></li>
 <li><a href="https://codeforces.com/problemset/problem/816/B">CF 816B: Karen and Coffee</a></li>
+<li><a href="https://codeforces.com/problemset/problem/276/C">CF 276C: Little Girl and Maximum Sum</a></li>
+<li><a href="https://codeforces.com/problemset/problem/295/A">CF 295A: Greg and Array</a></li>
 </ul>
 
               </article>
@@ -3161,6 +3635,20 @@ p[r][c] = a[r][c] + p[r-1][c] + p[r][c-1] - p[r-1][c-1]
       <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.tabs","navigation.expand"],"redirect":"../../redirect.json","search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"คัดลอกแล้ว","clipboard.copy":"คัดลอก","clipboard.error":"Could not copy to clipboard","search.result.more.one":"อีกหนึ่งในหน้านี้","search.result.more.other":"# เพิ่มเติมในหน้านี้","search.result.none":"ไม่พบเอกสารที่ตรงกัน","search.result.one":"พบเอกสารที่ตรงกัน","search.result.other":"พบ # เอกสารที่ตรงกัน","search.result.placeholder":"พิมพ์เพื่อเริ่มค้นหา","search.result.term.missing":"ไม่พบ","select.version":"เลือกเวอร์ชัน"},"version":null}</script>
     
     
+    
+    
+        <script src="https://cdn.jsdelivr.net/npm/katex@0/dist/katex.min.js"></script>
+        <script>
+            document.querySelectorAll(".arithmatex").forEach((el) => {
+                const tex = el.textContent.trim();
+                katex.render(tex.slice(2, -2), el, {
+                    displayMode: tex.startsWith("\\["),
+                    throwOnError: false,
+                });
+            });
+        </script>
+    
+    
       <script src="../../assets/javascripts/bundle.3509a7a6.min.js"></script>
       
       
@@ -3188,8 +3676,7 @@ p[r][c] = a[r][c] + p[r-1][c] + p[r][c-1] - p[r-1][c-1]
       
         <script src="../../js/widgets/stack-queue.js"></script>
       
-        <script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
-      
     
+
   </body>
 </html>
