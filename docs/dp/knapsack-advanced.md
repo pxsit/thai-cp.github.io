@@ -41,7 +41,7 @@ $$
 \text{new}[r + t w_i] = \max_{t - k_i \le j \le t} \big( \text{old}[r + j w_i] - j v_i \big) + t v_i
 $$
 
-ค่าในวงเล็บขึ้นกับ $j$ อย่างเดียว ส่วนช่วงของ $j$ เลื่อนไปทางขวาทีละหนึ่ง จึงเป็นโจทย์หาค่ามากสุดใน sliding window ใช้ [deque](../dsa-basic/queue.md) แบบ monotonic ได้
+ค่าในวงเล็บขึ้นกับ $j$ อย่างเดียว ส่วนช่วงของ $j$ เลื่อนไปทางขวาทีละหนึ่ง จึงเป็นโจทย์หาค่ามากสุดใน sliding window ใช้ [Monotonic Deque](../dsa-adv/monotonic-deque.md) ได้
 
 ```cpp
 vector<long long> dp(W + 1, 0); 

@@ -67,6 +67,8 @@ title: พื้นฐาน (Basic)
 ## โครงสร้างข้อมูลและอัลกอริทึมขั้นสูง
 
 - [Two Pointers](../dsa-adv/two-pointers.md)
+- [Monotonic Stack](../dsa-adv/monotonic-stack.md)
+- [Monotonic Deque](../dsa-adv/monotonic-deque.md)
 - [Coordinate Compression](../dsa-adv/coordinate-compression.md)
 - [Sweep Line](../dsa-adv/sweep-line.md)
 - [Greedy](../dsa-adv/greedy.md)
