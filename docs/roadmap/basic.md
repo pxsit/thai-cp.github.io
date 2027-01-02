@@ -66,6 +66,8 @@ title: พื้นฐาน (Basic)
 
 ## โครงสร้างข้อมูลและอัลกอริทึมขั้นสูง
 
+- [Two Pointers](../dsa-adv/two-pointers.md)
+- [Coordinate Compression](../dsa-adv/coordinate-compression.md)
 - [Greedy](../dsa-adv/greedy.md)
 - [Heap](../dsa-adv/heap.md)
 - [Priority Queue](../dsa-adv/priority-queue.md)
