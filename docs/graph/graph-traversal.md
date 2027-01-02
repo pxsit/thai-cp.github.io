@@ -359,37 +359,39 @@ Time Complexity : $\mathcal{O}(n + m)$
 
 มองช่องพื้นแต่ละช่องเป็น vertex และช่องพื้นที่ติดกันมี edge เชื่อมกัน จำนวนห้องคือจำนวน [connected component](graph-terminology.md#connected-component)
 
-ไล่ดูทุกช่อง ถ้าเจอช่องพื้นที่ยังไม่เคย visit ก็นับเพิ่มหนึ่งห้อง แล้วใช้ BFS เดินให้ทั่วห้องนั้น ช่องที่ติดกันคำนวณได้จาก `dr` และ `dc` จึงไม่ต้องสร้าง adjacency list
+ไล่ดูทุกช่อง ถ้าเจอช่องพื้นที่ยังไม่เคย visit ก็นับเพิ่มหนึ่งห้อง แล้วใช้ BFS เดินให้ทั่วห้องนั้น ช่องที่ติดกันคำนวณได้จาก `dx` และ `dy` จึงไม่ต้องสร้าง adjacency list
 
 ```cpp
 #include <bits/stdc++.h>
 using namespace std;
 
+int dx[] = {-1, 1, 0, 0};
+int dy[] = {0, 0, -1, 1};
+
 int main(){
     int n, m;
     cin >> n >> m;
-    vector<string> g(n);
-    for(auto &row : g) cin >> row;
+    vector<string> grid(n);
+    for(auto &row : grid) cin >> row;
 
-    int dr[] = {-1, 1, 0, 0}, dc[] = {0, 0, -1, 1};
     vector<vector<bool>> vis(n, vector<bool>(m, false));
     int rooms = 0;
     for(int i = 0; i < n; i++){
         for(int j = 0; j < m; j++){
-            if(g[i][j] == '#' || vis[i][j]) continue;
+            if(grid[i][j] == '#' || vis[i][j]) continue;
             rooms++;
             queue<pair<int, int>> q;
             vis[i][j] = true;
             q.push({i, j});
             while(!q.empty()){
-                auto [r, c] = q.front();
+                auto [x, y] = q.front();
                 q.pop();
                 for(int k = 0; k < 4; k++){
-                    int nr = r + dr[k], nc = c + dc[k];
-                    if(nr < 0 || nr >= n || nc < 0 || nc >= m) continue;  // ออกนอกตาราง
-                    if(g[nr][nc] == '#' || vis[nr][nc]) continue;
-                    vis[nr][nc] = true;  // จดตั้งแต่ตอนใส่ queue แต่ละช่องจึงเข้า queue ครั้งเดียว
-                    q.push({nr, nc});
+                    int nx = x + dx[k], ny = y + dy[k];
+                    if(nx < 0 || nx >= n || ny < 0 || ny >= m) continue;
+                    if(grid[nx][ny] == '#' || vis[nx][ny]) continue;
+                    vis[nx][ny] = true;
+                    q.push({nx, ny});
                 }
             }
         }
@@ -447,7 +449,8 @@ int main(){
             q.pop();
             for(int v : adj[u]){
                 if(team[v] == 0){
-                    team[v] = 3 - team[u];  // 1 เป็น 2 และ 2 เป็น 1
+                    if(team[u] == 1) team[v] = 2;
+                    else team[v] = 1;
                     q.push(v);
                 }
                 else if(team[v] == team[u]){
@@ -475,7 +478,7 @@ int main(){
 * [Course Schedule](https://cses.fi/problemset/task/1679)
 * [EDPC G: Longest Path (DP บน DAG)](https://atcoder.jp/contests/dp/tasks/dp_g)
 
-### Flood Fill และ BFS บนตาราง
+### Flood Fill and BFS on grid
 
 * [Counting Rooms](https://cses.fi/problemset/task/1192)
 * [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)
