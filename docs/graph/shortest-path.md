@@ -211,6 +211,54 @@ int main(){
 
     Dijkstra เลือก $a$ ที่ระยะ 2 ก่อน และคิดว่าได้คำตอบแล้ว แต่จริง ๆ ไปทาง $b$ ได้ระยะ $3 - 2 = 1$ ซึ่งสั้นกว่า
 
+## 0-1 BFS
+
+ถ้าทุก edge มีน้ำหนักเป็น 0 หรือ 1 เช่น ตารางที่เดินผ่านช่องว่างได้ฟรีแต่ทุบกำแพงเสีย 1 เราใช้ [deque](../dsa-basic/queue.md#deque) แทน priority queue ได้
+
+เมื่อดึง $u$ ที่มีระยะ $d$ ออกมาแล้ว relax ได้ ระยะใหม่ของ $v$ จะเป็นไปได้แค่สองแบบ
+
+- $w = 0$: ได้ระยะ $d$ ซึ่งน้อยที่สุดในคิว จึงใส่ด้านหน้า
+- $w = 1$: ได้ระยะ $d + 1$ ซึ่งมากที่สุดในคิว จึงใส่ด้านหลัง
+
+ระยะใน deque จึงเรียงจากน้อยไปมากเสมอ
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+const int INF = 1e9;
+
+int main(){
+    int n, m;
+    cin >> n >> m;
+    vector<vector<pair<int, int>>> adj(n + 1);
+    while (m--){
+        int u, v, w;
+        cin >> u >> v >> w;
+        adj[u].push_back({v, w});
+    }
+    vector<int> dist(n + 1, INF);
+    deque<pair<int, int>> dq;  // {ระยะ, vertex}
+    dist[1] = 0;
+    dq.push_back({0, 1});
+    while (!dq.empty()){
+        auto [d, u] = dq.front();
+        dq.pop_front();
+        if (d != dist[u]) continue;
+        for (auto [v, w] : adj[u]){
+            if (d + w < dist[v]){
+                dist[v] = d + w;
+                if (w == 0) dq.push_front({dist[v], v});
+                else dq.push_back({dist[v], v});
+            }
+        }
+    }
+
+    for (int i = 1; i <= n; i++) cout << dist[i] << " ";
+}
+```
+
+ใช้เวลา $\mathcal{O}(n + m)$
+
 ## Bellman-Ford algorithm
 
 ใช้ได้แม้มีน้ำหนักติดลบ โดยการอัปเดตระยะด้วย **ทุกเส้น** แล้วทำซ้ำ $n - 1$ รอบ
@@ -337,6 +385,7 @@ loop ของ `k` ต้องอยู่ **นอกสุด** ถ้าส�
 | โจทย์เป็นแบบไหน                 | ใช้            | เวลา               |
 |---------------------------------|----------------|--------------------|
 | ทุกเส้นยาวเท่ากัน               | BFS            | $\mathcal{O}(n + m)$         |
+| น้ำหนักเป็น 0 หรือ 1             | 0-1 BFS        | $\mathcal{O}(n + m)$         |
 | ไม่มีค่าติดลบ เริ่มจาก vertex เดียว  | Dijkstra using pq      | $\mathcal{O}((n + m)\log n)$ |
 | เหมือนข้อบน แต่ $m$ ใกล้เคียง $n^2$          | Dijkstra using array | $\mathcal{O}(n^2 + m)$ |
 | มีค่าติดลบ                      | Bellman-Ford   | $\mathcal{O}(nm)$            |
@@ -424,6 +473,13 @@ int main(){
 - [Cycle Finding](https://cses.fi/problemset/task/1197)
 - [Flight Discount](https://cses.fi/problemset/task/1195)
 - [codecube_228](https://programming.in.th/tasks/codecube_228)
+
+### 0-1 BFS
+
+- [Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/)
+- [Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/)
+- [ABC213 E: Stronger Takahashi](https://atcoder.jp/contests/abc213/tasks/abc213_e)
+- [Tracks in the Snow (BOI 2013)](https://oj.uz/problem/view/BOI13_tracks)
 
 ## อ่านเพิ่มเติม
 

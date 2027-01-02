@@ -353,14 +353,139 @@ for(int src=0; src<n; src++){
 
 Time Complexity : $\mathcal{O}(n + m)$
 
+## [Flood Fill](https://cses.fi/problemset/task/1192)
+
+มีแผนที่ขนาด $n \times m$ ช่อง `.` คือพื้นและ `#` คือกำแพง เดินไปช่องพื้นที่ติดกันได้สี่ทิศ ให้นับว่ามีห้องกี่ห้อง
+
+มองช่องพื้นแต่ละช่องเป็น vertex และช่องพื้นที่ติดกันมี edge เชื่อมกัน จำนวนห้องคือจำนวน [connected component](graph-terminology.md#connected-component)
+
+ไล่ดูทุกช่อง ถ้าเจอช่องพื้นที่ยังไม่เคย visit ก็นับเพิ่มหนึ่งห้อง แล้วใช้ BFS เดินให้ทั่วห้องนั้น ช่องที่ติดกันคำนวณได้จาก `dr` และ `dc` จึงไม่ต้องสร้าง adjacency list
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int n, m;
+    cin >> n >> m;
+    vector<string> g(n);
+    for(auto &row : g) cin >> row;
+
+    int dr[] = {-1, 1, 0, 0}, dc[] = {0, 0, -1, 1};
+    vector<vector<bool>> vis(n, vector<bool>(m, false));
+    int rooms = 0;
+    for(int i = 0; i < n; i++){
+        for(int j = 0; j < m; j++){
+            if(g[i][j] == '#' || vis[i][j]) continue;
+            rooms++;
+            queue<pair<int, int>> q;
+            vis[i][j] = true;
+            q.push({i, j});
+            while(!q.empty()){
+                auto [r, c] = q.front();
+                q.pop();
+                for(int k = 0; k < 4; k++){
+                    int nr = r + dr[k], nc = c + dc[k];
+                    if(nr < 0 || nr >= n || nc < 0 || nc >= m) continue;  // ออกนอกตาราง
+                    if(g[nr][nc] == '#' || vis[nr][nc]) continue;
+                    vis[nr][nc] = true;  // จดตั้งแต่ตอนใส่ queue แต่ละช่องจึงเข้า queue ครั้งเดียว
+                    q.push({nr, nc});
+                }
+            }
+        }
+    }
+    cout << rooms;
+}
+```
+
+ใช้เวลา $\mathcal{O}(nm)$
+
+## [Bipartite Check](https://cses.fi/problemset/task/1668)
+
+มีนักเรียน $n$ คนและคู่เพื่อน $m$ คู่ ให้แบ่งนักเรียนเป็นสองทีมโดยที่เพื่อนกันต้องอยู่คนละทีม
+
+กราฟที่แบ่ง vertex เป็นสองกลุ่มได้ โดยทุก edge เชื่อมระหว่างคนละกลุ่ม เรียกว่า **bipartite graph**
+
+```mermaid
+graph LR
+    1((1)) --- 2((2))
+    2 --- 3((3))
+    3 --- 4((4))
+    4 --- 1
+    5((5)) --- 6((6))
+    6 --- 7((7))
+    7 --- 5
+```
+
+1, 2, 3, 4 แบ่งเป็น {1, 3} กับ {2, 4} ได้ ส่วน 5, 6, 7 แบ่งไม่ได้ เพราะเป็นเพื่อนกันหมดทั้งสามคน
+
+ให้คนแรกของแต่ละ component อยู่ทีม 1 เพื่อนของคนนั้นก็ต้องอยู่ทีม 2 และเพื่อนของเพื่อนต้องอยู่ทีม 1 สลับกันไปเรื่อย ๆ ถ้าเจอ edge ที่ทั้งสองข้างอยู่ทีมเดียวกัน แปลว่าแบ่งไม่ได้
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int n, m;
+    cin >> n >> m;
+    vector<vector<int>> adj(n + 1);
+    while(m--){
+        int u, v;
+        cin >> u >> v;
+        adj[u].push_back(v);
+        adj[v].push_back(u);
+    }
+
+    vector<int> team(n + 1, 0);  // 0 = ยังไม่มีทีม
+    for(int s = 1; s <= n; s++){
+        if(team[s] != 0) continue;
+        queue<int> q;
+        team[s] = 1;
+        q.push(s);
+        while(!q.empty()){
+            int u = q.front();
+            q.pop();
+            for(int v : adj[u]){
+                if(team[v] == 0){
+                    team[v] = 3 - team[u];  // 1 เป็น 2 และ 2 เป็น 1
+                    q.push(v);
+                }
+                else if(team[v] == team[u]){
+                    cout << "IMPOSSIBLE";
+                    return 0;
+                }
+            }
+        }
+    }
+    for(int i = 1; i <= n; i++) cout << team[i] << ' ';
+}
+```
+
+ใช้เวลา $\mathcal{O}(n + m)$
+
+กราฟเป็น bipartite ก็ต่อเมื่อไม่มี [cycle](graph-terminology.md#cycle) ที่ยาวเป็นเลขคี่
+
 ## โจทย์
 
-* [Counting Rooms](https://cses.fi/problemset/task/1192)
-* [Labyrinth](https://cses.fi/problemset/task/1193)
+### DFS และ BFS
+
 * [Building Roads](https://cses.fi/problemset/task/1666)
 * [Message Route](https://cses.fi/problemset/task/1667)
-* [Building Teams](https://cses.fi/problemset/task/1668)
 * [Round Trip](https://cses.fi/problemset/task/1669)
-* [Monsters](https://cses.fi/problemset/task/1194)
 * [Course Schedule](https://cses.fi/problemset/task/1679)
 * [EDPC G: Longest Path (DP บน DAG)](https://atcoder.jp/contests/dp/tasks/dp_g)
+
+### Flood Fill และ BFS บนตาราง
+
+* [Counting Rooms](https://cses.fi/problemset/task/1192)
+* [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)
+* [Labyrinth](https://cses.fi/problemset/task/1193)
+* [CF 616C: The Labyrinth](https://codeforces.com/problemset/problem/616/C)
+* [The Wall (TOI17)](https://programming.in.th/tasks/toi17_wall)
+* [Monsters](https://cses.fi/problemset/task/1194)
+
+### Bipartite Check
+
+* [Building Teams](https://cses.fi/problemset/task/1668)
+* [CF 687A: NP-Hard Problem](https://codeforces.com/problemset/problem/687/A)
+* [ABC282 D: Make Bipartite 2](https://atcoder.jp/contests/abc282/tasks/abc282_d)
