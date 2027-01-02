@@ -2630,17 +2630,6 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#too-slow" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Too slow?
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#dijkstra-using-array" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3190,17 +3179,6 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#too-slow" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Too slow?
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#dijkstra-using-array" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3442,7 +3420,6 @@
 </span><span id="__span-1-41"><a id="__codelineno-1-41" name="__codelineno-1-41" href="#__codelineno-1-41"></a><span class="p">}</span>
 </span></code></pre></div>
 <p>วิธีนี้ตอบถูก แต่ vertex หนึ่งอาจถูกดึงออกมาหลายรอบ กรณีแย่ที่สุดแต่ละ vertex เข้าคิวได้ถึงประมาณ <span class="arithmatex">\(n\)</span> รอบ จึงใช้เวลา <span class="arithmatex">\(\mathcal{O}(nm)\)</span></p>
-<h3 id="too-slow">Too slow?</h3>
 <p>เวลาที่เสียไปมาจากการดึง vertex ที่ <code>dist</code> ยังไม่ใช่ค่าจริง พอเจอทางที่สั้นกว่าทีหลังก็ต้องทำซ้ำ ถ้าเลือกตัวที่ได้ค่าจริงแล้วเสมอ แต่ละ vertex ก็ทำแค่ครั้งเดียว นี่คือ Dijkstra ซึ่งทำซ้ำสองขั้นนี้</p>
 <ol>
 <li>เลือก vertex ที่มี <code>dist</code> น้อยที่สุดที่ยังไม่เคยโดนเลือก โดยเรียกว่า vertex <span class="arithmatex">\(u\)</span></li>
