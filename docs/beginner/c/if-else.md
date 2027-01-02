@@ -1,6 +1,6 @@
 ---
 title: คำสั่ง if - else
-author: Pakin Olanraktham & Pasit Sangprachathanarak
+author: Pakin Olanraktham & Pasit
 level:
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Topological Sort
-author: Pasit Sangprachathanarak
+author: Pasit
 ---
 
 ควรอ่าน [Graph Traversal](graph-traversal.md) มาก่อน

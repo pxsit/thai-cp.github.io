@@ -1,6 +1,6 @@
 ---
 title: Knapsack
-author: Tossaporn Saengja & Pasit Sangprachathanarak
+author: Tossaporn Saengja & Pasit
 ---
 
 ควรอ่าน [Introduction to DP](intro.md) มาก่อน

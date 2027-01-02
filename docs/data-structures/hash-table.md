@@ -1,6 +1,6 @@
 ---
 title: Hash Table
-author: Tossaporn Saengja & Pasit Sangprachathanarak
+author: Tossaporn Saengja & Pasit
 ---
 
 ## แนวคิด

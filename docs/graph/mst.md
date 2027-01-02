@@ -1,6 +1,6 @@
 ---
 title: Minimum Spanning Tree
-author: Pasit Sangprachathanarak
+author: Pasit
 ---
 
 ควรอ่าน [Disjoint Set Union](dsu.md) มาก่อน

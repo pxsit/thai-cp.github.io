@@ -1,6 +1,6 @@
 ---
 title: Interval DP
-author: Tossaporn Saengja & Pasit Sangprachathanarak
+author: Tossaporn Saengja & Pasit
 ---
 
 ควรอ่าน [Introduction to DP](intro.md) และ [Prefix Sum](../dsa-basic/prefix-sum.md) มาก่อน

@@ -1,6 +1,6 @@
 ---
 title: Time Complexity
-author: Pakin Olanraktham & Pasit Sangprachathanarak
+author: Pakin Olanraktham & Pasit
 level: 
 ---
 

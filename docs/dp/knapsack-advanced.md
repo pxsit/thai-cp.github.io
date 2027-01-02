@@ -1,6 +1,6 @@
 ---
 title: Advanced Knapsack
-author: Pasit Sangprachathanarak
+author: Pasit
 ---
 
 ควรอ่าน [Knapsack](knapsack.md) มาก่อน

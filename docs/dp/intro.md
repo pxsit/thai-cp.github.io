@@ -1,6 +1,6 @@
 ---
 title: Introduction to DP
-author: Tossaporn Saengja & Pasit Sangprachathanarak
+author: Tossaporn Saengja & Pasit
 ---
 
 ## หลักการ

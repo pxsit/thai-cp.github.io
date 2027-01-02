@@ -1,6 +1,6 @@
 ---
 title: Disjoint Set Union
-author: Pasit Sangprachathanarak
+author: Pasit
 ---
 
 สมมติว่ามีคน $n$ คน แล้วมีคำสั่งอยู่สองแบบ

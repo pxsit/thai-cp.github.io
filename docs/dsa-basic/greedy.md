@@ -1,6 +1,6 @@
 ---
 title: Greedy
-author: Tossaporn Saengja & Pasit Sangprachathanarak
+author: Tossaporn Saengja & Pasit
 ---
 
 ปัญหา optimization หลายข้อแก้ได้โดยตัดสินใจทีละขั้น **Greedy** คือการเลือกตัวเลือกที่ดูดีที่สุด **ณ ตอนนั้น** เสมอ โดยไม่ย้อนกลับมาเปลี่ยน และหวังว่าการเลือกที่ดีที่สุดเฉพาะหน้า (local) จะนำไปสู่คำตอบที่ดีที่สุดโดยรวม (global)

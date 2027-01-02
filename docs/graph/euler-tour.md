@@ -1,6 +1,6 @@
 ---
 title: Euler Tour
-author: Pasit Sangprachathanarak
+author: Pasit
 ---
 
 ควรอ่าน [Graph Traversal](graph-traversal.md) และ [Prefix Sum](../dsa-basic/prefix-sum.md) มาก่อน

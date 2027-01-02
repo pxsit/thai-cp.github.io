@@ -1,6 +1,6 @@
 ---
 title: Sorting Algorithms
-author: Pasit Sangprachathanarak
+author: Pasit
 level: Normal
 ---
 

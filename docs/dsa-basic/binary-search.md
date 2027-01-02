@@ -1,6 +1,6 @@
 ---
 title: Binary Search
-author: njoop & Pasit Sangprachathanarak
+author: njoop & Pasit
 level: Normal
 ---
 

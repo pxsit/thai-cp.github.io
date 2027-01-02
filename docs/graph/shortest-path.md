@@ -1,6 +1,6 @@
 ---
 title: Shortest Path
-author: Pasit Sangprachathanarak
+author: Pasit
 ---
 
 Shortest path algorithm เป็นวิธีหาทางที่สั้นที่สุด เช่น จากบ้านไปโรงเรียนควรไปทางไหนถึงจะใช้เวลาน้อยที่สุด

@@ -1,6 +1,6 @@
 ---
 title: Digit DP
-author: Pasit Sangprachathanarak
+author: Pasit
 ---
 
 ควรอ่าน [Introduction to DP](intro.md) และ [Recursion](../dsa-basic/recursion.md) มาก่อน

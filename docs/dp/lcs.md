@@ -1,6 +1,6 @@
 ---
 title: Longest Common Subsequence (LCS)
-author: Pasit Sangprachathanarak
+author: Pasit
 ---
 
 ควรอ่าน [Introduction to DP](intro.md) มาก่อน
