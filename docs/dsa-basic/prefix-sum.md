@@ -139,13 +139,60 @@ int main(){
 
 สร้างตารางใช้ $\mathcal{O}(nm)$ หลังจากนั้นตอบได้คำถามละ $\mathcal{O}(1)$
 
+## Difference Array
+
+มี array ยาว $n$ และคำสั่ง $q$ ครั้ง แต่ละครั้งให้บวก $x$ เข้าไปในทุกตัวตั้งแต่ตำแหน่ง $l$ ถึง $r$ เมื่อทำครบทุกคำสั่งแล้ว ให้ตอบค่าของทุกตำแหน่ง
+
+ถ้าบวกทีละตัวจะใช้เวลา $\mathcal{O}(nq)$
+
+เราจดแค่จุดที่ค่าเปลี่ยนก็พอ คือ `d[l] += x` และ `d[r + 1] -= x` เมื่อครบทุกคำสั่งแล้วทำ prefix sum ของ `d` หนึ่งครั้ง จะได้ค่าที่ต้องบวกเพิ่มในแต่ละตำแหน่ง
+
+เช่น $n = 5$ บวก 3 ที่ตำแหน่ง 2 ถึง 4 แล้วบวก 2 ที่ตำแหน่ง 1 ถึง 3
+
+| index | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| `d` | 2 | 3 | 0 | -2 | -3 |
+| prefix sum ของ `d` | 2 | 5 | 5 | 3 | 0 |
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int n, q;
+    cin >> n >> q;
+    vector<long long> a(n + 1), d(n + 2, 0);  // r + 1 อาจเท่ากับ n + 1
+    for (int i = 1; i <= n; i++) cin >> a[i];
+    while (q--){
+        int l, r;
+        long long x;
+        cin >> l >> r >> x;
+        d[l] += x;
+        d[r + 1] -= x;
+    }
+    for (int i = 1; i <= n; i++){
+        d[i] += d[i - 1];
+        cout << a[i] + d[i] << " ";
+    }
+}
+```
+
+ใช้เวลา $\mathcal{O}(n + q)$
+
 ## โจทย์เพิ่มเติม
+
+### Prefix Sum
 
 - [Static Range Sum Queries](https://cses.fi/problemset/task/1646)
 - [Factory](https://programming.in.th/tasks/1024)
 - [กุญแจ (2 มิติ)](https://programming.in.th/tasks/1077)
 - [Forest Queries (2 มิติ)](https://cses.fi/problemset/task/1652)
-- [CF 295A: Greg and Array (difference array)](https://codeforces.com/problemset/problem/295/A)
 - [Subarray Divisibility](https://cses.fi/problemset/task/1662)
 - [CF 466C: Number of Ways](https://codeforces.com/problemset/problem/466/C)
+
+### Difference Array
+
+- [ABC183 D: Water Heater](https://atcoder.jp/contests/abc183/tasks/abc183_d)
 - [CF 816B: Karen and Coffee](https://codeforces.com/problemset/problem/816/B)
+- [CF 276C: Little Girl and Maximum Sum](https://codeforces.com/problemset/problem/276/C)
+- [CF 295A: Greg and Array](https://codeforces.com/problemset/problem/295/A)

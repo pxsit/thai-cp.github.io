@@ -1,6 +1,6 @@
 ---
 title: Recursion
-author: Tossaporn Saengja
+author: Tossaporn Saengja & Pasit
 ---
 
 ## แนวคิด
@@ -131,34 +131,68 @@ int main(){ gen(0); }
     ...
     2 2 2
 
-### ไม่มี base case หรือปัญหาไม่เล็กลง
+## Backtracking
 
-ฟังก์ชันจะเรียกตัวเองไม่รู้จบจน call stack เต็ม (stack overflow)
+ถ้ารู้ตั้งแต่กลางทางว่าสิ่งที่เลือกไปใช้ไม่ได้แล้ว เราหยุดตรงนั้นแล้วย้อนกลับไปลองตัวเลือกอื่นได้เลย โดยไม่ต้องสร้างลำดับจนครบก่อน วิธีนี้เรียกว่า **backtracking**
+
+**โจทย์**: [Chessboard and Queens](https://cses.fi/problemset/task/1624) วาง queen 8 ตัวบนกระดานขนาด $8 \times 8$ โดยไม่ให้กินกันและห้ามวางบนช่อง `*` ให้นับว่าวางได้กี่วิธี
+
+แต่ละแถวต้องมี queen หนึ่งตัวพอดี จึงวางทีละแถว
+
+- **State**: `r` = แถวที่กำลังจะวาง และจดว่าคอลัมน์กับแนวทแยงไหนมี queen แล้ว
+- **Base case**: `r == 8` แปลว่าวางครบแล้ว ให้นับเพิ่มหนึ่งวิธี
+- **Recursive case**: ลองทุกช่องในแถว `r` ที่ยังวางได้ เรียก `place(r + 1)` แล้วยก queen ออกก่อนลองช่องถัดไป
+
+ช่องที่อยู่บนแนวทแยงเดียวกันจะมี $r + c$ เท่ากัน หรือ $r - c$ เท่ากัน
 
 ```cpp
-int factorial(int n){ return n * factorial(n - 1); }  // ไม่มี base case
+#include <bits/stdc++.h>
+using namespace std;
+
+string board[8];
+bool col[8], diag1[15], diag2[15];
+int ways = 0;
+
+void place(int r){
+    if (r == 8){
+        ways++;
+        return;
+    }
+    for (int c = 0; c < 8; c++){
+        int x = r + c, y = r - c + 7;  // บวก 7 เพราะ r - c ติดลบได้
+        if (board[r][c] == '*' || col[c] || diag1[x] || diag2[y]) continue;
+        col[c] = diag1[x] = diag2[y] = true;   // วาง
+        place(r + 1);
+        col[c] = diag1[x] = diag2[y] = false;  // ยกออก
+    }
+}
+
+int main(){
+    for (int r = 0; r < 8; r++) cin >> board[r];
+    place(0);
+    cout << ways;
+}
 ```
 
-จะเกิด error เช่น
+ถ้าลองทุกแบบจะมี $8^8 \approx 1.7 \times 10^7$ แบบ แต่โค้ดนี้เรียก `place` แค่ 2057 ครั้งเมื่อกระดานว่าง
 
-    "./a.out" terminated by signal SIGSEGV (Address boundary error)
-
-ถึงโค้ดจะถูก แต่ถ้าเรียกซ้อนกันหลักแสนถึงล้านชั้นก็อาจ stack overflow ได้ กรณีนี้ให้เปลี่ยนไปใช้ loop
-
-## โจทย์แนะนำ
-
-- ลำดับยาว 5 ที่แต่ละหลักมีค่าไม่เกิน 6 โดยเพิ่มเงื่อนไขทีละข้อ
-    - ตัวเลขก่อนหน้าต้องน้อยกว่าหรือเท่ากับตัวถัดไป
-    - ตัวเลขห้ามซ้ำ
-- กลับข้อความ (reverse string) โดยไม่ใช้ loop
-    - กลับทั้งข้อความ เช่น `iamastring` เป็น `gnirtsamai`
-    - กลับเฉพาะภายในคำที่คั่นด้วยเว้นวรรค เช่น `i am a string` เป็น `i ma a gnirts`
-
-!problems [prog-0019, prog-0039]
+ถ้าตัดเงื่อนไขแนวทแยงและช่อง `*` ออก เหลือแค่ `col` จะได้ทุก permutation ของ 0 ถึง 7
 
 ## โจทย์ฝึกฝน (Practice Problems)
+
+### Recursion
+!problems [prog-0019, prog-0039]
 
 - [Tower of Hanoi](https://cses.fi/problemset/task/2165)
 - [Apple Division](https://cses.fi/problemset/task/1623)
 - [Domino (TOI6)](https://programming.in.th/tasks/toi6_domino)
 - [Sport (TOI8)](https://programming.in.th/tasks/toi8_sport)
+
+### Backtracking
+
+- [อาหารโอชา (TOI7)](https://programming.in.th/tasks/toi7_food)
+- [Creating Strings](https://cses.fi/problemset/task/1622)
+- [Combination Sum](https://leetcode.com/problems/combination-sum/)
+- [Chessboard and Queens](https://cses.fi/problemset/task/1624)
+- [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/)
+- [Grid Path Description](https://cses.fi/problemset/task/1625)
