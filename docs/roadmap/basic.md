@@ -57,6 +57,13 @@ title: พื้นฐาน (Basic)
 - [Linked List](../dsa-basic/linked-list.md)
 - [Recursion](../dsa-basic/recursion.md)
 
+## คณิตศาสตร์
+
+- [GCD & LCM](../math/gcd.md)
+- [Prime Numbers](../math/prime.md)
+- [Modular Arithmetic](../math/modular-arithmetic.md)
+- [Combinatorics](../math/combinatorics.md)
+
 ## โครงสร้างข้อมูลและอัลกอริทึมขั้นสูง
 
 - [Greedy](../dsa-adv/greedy.md)
